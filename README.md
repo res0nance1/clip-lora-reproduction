@@ -7,7 +7,7 @@
 
 ## Project goal
 
-1. **Reproduction:** few-shot top-1 accuracy of CLIP-LoRA with CLIP ViT-B/16 on a subset of the paper's 11 datasets (EuroSAT, DTD, Flowers102, OxfordPets, Caltech101), 1 / 4 / 16 shots, 3 seeds — the same protocol as the paper.
+1. **Reproduction:** few-shot top-1 accuracy of CLIP-LoRA with CLIP ViT-B/16 on a subset of the paper's 11 datasets (EuroSAT, DTD, Flowers102, OxfordPets, Caltech101, FGVC Aircraft, Food101, UCF101), 1 / 4 / 16 shots, 3 seeds — the same protocol as the paper.
 2. **Extension:** (a) re-run the paper's ablation (Sec. 6, Fig. 3) on LoRA rank and adapted encoder (vision / text / both) and extend it to 1 and 16 shots; (b) apply CLIP-LoRA to a dataset not used in the paper. *(in progress)*
 
 ## Setup
@@ -17,18 +17,19 @@ Tested on TU Wien JupyterHub (Python 3.11, PyTorch 2.15 + CUDA 13, NVIDIA T4 / V
 ~~~bash
 git clone git@github.com:res0nance1/clip-lora-reproduction.git ~/CLIP-LoRA
 cd ~/CLIP-LoRA
-python -m venv ~/venvs/cliplora --system-site-packages   # reuses the preinstalled PyTorch
-source ~/venvs/cliplora/bin/activate
-pip install -r requirements.txt
-bash setup/download_data.sh          # ~3 GB into ~/data, ~15 min
+bash setup/setup.sh                              # venv + requirements + all 8 datasets into ~/data
+# or only the datasets you need:
+DATASETS="eurosat dtd" bash setup/setup.sh
+source ~/venvs/cliplora/bin/activate             # in every new terminal
 ~~~
 
-Exact package versions: [`setup/environment_freeze.txt`](setup/environment_freeze.txt).
+Available datasets: `eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101` (+ optional `sun397`, ~37 GB).
+The script skips datasets that are already downloaded. Exact package versions: [`setup/environment_freeze.txt`](setup/environment_freeze.txt).
 
 ## Running the experiments
 
 ~~~bash
-# all reproduction runs (5 datasets x 3 shot settings x 3 seeds)
+# all reproduction runs (8 datasets x 3 shot settings x 3 seeds)
 nohup ./scripts/run_repro.sh > logs/run_repro.out 2>&1 &
 
 # only some datasets
@@ -46,7 +47,7 @@ ViT-B/16, LoRA rank r=2, alpha=1, dropout 0.25, LoRA on Q/K/V in both encoders a
 
 ## Datasets
 
-Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Download sources and folder layout: [`setup/download_data.sh`](setup/download_data.sh).
+Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Download sources and folder layout: [`setup/setup.sh`](setup/setup.sh).
 
 | Dataset | Classes | Test images |
 |---|---|---|
@@ -86,7 +87,7 @@ Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Downlo
 ## Repository structure
 
 ~~~
-setup/      download_data.sh, environment_freeze.txt
+setup/      setup.sh (env + data), environment_freeze.txt
 scripts/    run_repro.sh, parse_results.py
 logs/       raw logs, one file per run: <dataset>_<shots>s_s<seed>.log
 results/    repro_results.csv
