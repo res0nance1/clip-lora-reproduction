@@ -61,6 +61,8 @@ Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Downlo
 
 - The original Caltech101 URL is dead; we download from CaltechDATA. EuroSAT falls back to Zenodo (`EuroSAT_RGB`) if the DFKI server is down.
 - `DATASETS.md` and the code disagree on folder names (`dtd` vs `DTD`, `oxford_flowers` vs `Flower102`, `oxford_pets` vs `OxfordPets`, `caltech-101` vs `Caltech101`). We keep the code unchanged and create symlinks.
+- StanfordCars: official Stanford URLs are dead; images taken from an unofficial CoOp-format mirror (huggingface.co/zhengli97/prompt_learning_dataset). We verified that its split file is identical (md5) to the official CoOp split and that all 16,185 files are present.
+- SUN397: the Princeton URL returns 404; we use the same Hugging Face mirror (split verified by md5, all 39,700 files present).
 - PyTorch 2.15 instead of 2.0.1 — runs without code changes (only deprecation warnings).
 - `alpha` is not reported in the paper; we use the code default (1).
 

@@ -103,12 +103,10 @@ get_stanford_cars() {
 }
 
 get_sun397() {
+  # Princeton URL is dead (404) -> unofficial CoOp-format mirror on Hugging Face (~39 GB, ~80 GB peak while unzipping)
   if [ -f sun397/split_zhou_SUN397.json ]; then echo "skip"; return; fi
-  mkdir -p sun397 && cd sun397
-  wget -c http://vision.princeton.edu/projects/2010/SUN/SUN397.tar.gz
-  tar xzf SUN397.tar.gz && rm SUN397.tar.gz
-  gdown 1y2RD81BYuiyvebdN-JymPfyWYcd8_MUq -O split_zhou_SUN397.json
-  cd "$DATA"
+  wget -c -O sun397.zip "https://huggingface.co/zhengli97/prompt_learning_dataset/resolve/main/sun397.zip"
+  unzip -q sun397.zip && rm sun397.zip
 }
 
 for d in $DATASETS; do
