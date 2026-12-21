@@ -7,7 +7,7 @@
 
 ## Project goal
 
-1. **Reproduction:** few-shot top-1 accuracy of CLIP-LoRA with CLIP ViT-B/16 on a subset of the paper's 11 datasets (EuroSAT, DTD, Flowers102, OxfordPets, Caltech101, FGVC Aircraft, Food101, UCF101), 1 / 4 / 16 shots, 3 seeds — the same protocol as the paper.
+1. **Reproduction:** few-shot top-1 accuracy of CLIP-LoRA with CLIP ViT-B/16 on **10 of the paper's 11 datasets** (all except ImageNet, see below), 1 / 4 / 16 shots, 3 seeds — the same protocol as the paper.
 2. **Extension:** (a) re-run the paper's ablation (Sec. 6, Fig. 3) on LoRA rank and adapted encoder (vision / text / both) and extend it to 1 and 16 shots; (b) apply CLIP-LoRA to a dataset not used in the paper. *(in progress)*
 
 ## Setup
@@ -17,7 +17,7 @@ Tested on TU Wien JupyterHub (Python 3.11, PyTorch 2.15 + CUDA 13, NVIDIA T4 / V
 ~~~bash
 git clone git@github.com:res0nance1/clip-lora-reproduction.git ~/CLIP-LoRA
 cd ~/CLIP-LoRA
-bash setup/setup.sh                              # venv + requirements + all 9 datasets into ~/data
+bash setup/setup.sh                              # venv + requirements + 9 datasets (SUN397 optional) into ~/data
 # or only the datasets you need:
 DATASETS="eurosat dtd" bash setup/setup.sh
 source ~/venvs/cliplora/bin/activate             # in every new terminal
@@ -49,13 +49,28 @@ ViT-B/16, LoRA rank r=2, alpha=1, dropout 0.25, LoRA on Q/K/V in both encoders a
 
 Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Download sources and folder layout: [`setup/setup.sh`](setup/setup.sh).
 
-| Dataset | Classes | Test images |
-|---|---|---|
-| EuroSAT | 10 | 8,100 |
-| DTD | 47 | 1,692 |
-| Flowers102 | 102 | 2,463 |
-| OxfordPets | 37 | 3,669 |
-| Caltech101 | 100 | 2,465 |
+| Dataset | `--dataset` | Classes | Test images | Size on disk |
+|---|---|---|---|---|
+| EuroSAT | `eurosat` | 10 | 8,100 | 0.1 GB |
+| DTD | `dtd` | 47 | 1,692 | 0.6 GB |
+| Flowers102 | `oxford_flowers` | 102 | 2,463 | 0.3 GB |
+| OxfordPets | `oxford_pets` | 37 | 3,669 | 0.8 GB |
+| Caltech101 | `caltech101` | 100 | 2,465 | 0.1 GB |
+| FGVC Aircraft | `fgvc` | 100 | 3,333 | 2.6 GB |
+| Food101 | `food101` | 101 | 30,300 | 4.9 GB |
+| UCF101 | `ucf101` | 101 | 3,783 | 0.1 GB |
+| StanfordCars | `stanford_cars` | 196 | 8,041 | 1.9 GB |
+| SUN397 | `sun397` | 397 | 19,850 | 38 GB |
+
+`bash setup/setup.sh` downloads the first 9; SUN397 only on request (`DATASETS="sun397" bash setup/setup.sh`) because of its size.
+
+### Why 10 of the 11 datasets
+
+The paper evaluates on 11 datasets. We use all of them **except ImageNet**:
+- ImageNet (ILSVRC 2012) is ~150 GB and requires registration; it is not available on the TU Wien JupyterHub cluster (we asked the lecturer).
+- With 1,000 classes, every training iteration passes 1,000 prompts through the (LoRA-adapted) text encoder, and evaluation uses 50,000 test images, so each run would cost several times more than on the other datasets.
+
+The remaining 10 datasets cover all task types of the paper (generic objects, fine-grained, textures, satellite, scenes, actions), so the reproduction still tests the paper's main claim. The paper's average over 11 datasets is therefore compared with the paper's numbers on the same 10 datasets.
 
 ### Differences from the original instructions
 
@@ -72,13 +87,21 @@ Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Downlo
 
 *To be filled with `python scripts/parse_results.py`.*
 
-| Dataset | 1-shot (ours / paper) | 4-shot (ours / paper) | 16-shot (ours / paper) | Zero-shot (ours / paper) |
+| Dataset | Zero-shot (ours / paper) | 1-shot (ours / paper) | 4-shot (ours / paper) | 16-shot (ours / paper) |
 |---|---|---|---|---|
-| EuroSAT | 72.47* / 72.3 | – / 84.9 | – / 92.1 | 42.22 / 47.5 |
-| DTD | – / 54.3 | – / 63.8 | – / 72.0 | – / 43.6 |
-| Flowers102 | – / 83.2 | – / 93.7 | – / 98.0 | – / 71.4 |
-| OxfordPets | – / 92.3 | – / 91.0 | – / 92.4 | – / 89.1 |
-| Caltech101 | – / 93.7 | – / 95.2 | – / 96.4 | – / 92.9 |
+| EuroSAT | 42.22 / 47.5 | 72.47* / 72.3 | – / 84.9 | – / 92.1 |
+| DTD | – / 43.6 | – / 54.3 | – / 63.8 | – / 72.0 |
+| Flowers102 | – / 71.4 | – / 83.2 | – / 93.7 | – / 98.0 |
+| OxfordPets | – / 89.1 | – / 92.3 | – / 91.0 | – / 92.4 |
+| Caltech101 | – / 92.9 | – / 93.7 | – / 95.2 | – / 96.4 |
+| FGVC Aircraft | – / 24.7 | – / 30.2 | – / 37.9 | – / 54.7 |
+| Food101 | – / 86.1 | – / 84.3 | – / 82.7 | – / 84.2 |
+| UCF101 | – / 66.7 | – / 76.3 | – / 81.1 | – / 86.7 |
+| StanfordCars | – / 65.3 | – / 70.1 | – / 77.4 | – / 86.3 |
+| SUN397 | – / 62.6 | – / 70.4 | – / 72.8 | – / 76.1 |
+| *ImageNet (not run)* | – / 66.7 | – / 70.4 | – / 71.4 | – / 73.6 |
+
+Paper numbers: Table 2 of the paper (ViT-B/16).
 
 \* single seed so far.
 
@@ -98,10 +121,9 @@ clip/, datasets/, loralib/, main.py, lora.py, utils.py, run_utils.py   # origina
 
 ## Contributions
 
-- **MD Uthba Bin Anowar Binoy:** environment setup, data pipeline, repository.
-- **Dmytro Panychuk:** reproduction runs.
-- **Frederic Lechner:** extension experiments.
-- All members: analysis of results and presentation.
+- **Dmytro Panychuk:** environment setup, data pipeline (`setup/setup.sh`, replacement mirrors for dead dataset URLs, split verification), repository; reproduction runs; extension experiments; analysis and presentation.
+- **MD Uthba Bin Anowar Binoy:** reproduction runs; extension experiments; analysis and presentation.
+- **Frederic Lechner:** reproduction runs; extension experiments; analysis and presentation.
 
 ## Acknowledgements
 
