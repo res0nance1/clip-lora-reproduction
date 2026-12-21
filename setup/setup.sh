@@ -1,15 +1,14 @@
 #!/bin/bash
 # One-command setup: Python env + requirements + datasets.
 # Usage:
-#   bash setup/setup.sh                                  # all 8 datasets
+#   bash setup/setup.sh                                  # all 10 datasets (~50 GB)
 #   DATASETS="eurosat dtd" bash setup/setup.sh           # only some
-#   DATASETS="sun397" bash setup/setup.sh                # optional, ~37 GB
 # Already downloaded datasets are skipped, so the script can be re-run safely.
 set -e
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 DATA=${DATA:-$HOME/data}
 VENV=${VENV:-$HOME/venvs/cliplora}
-DATASETS=${DATASETS:-"eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101 stanford_cars"}
+DATASETS=${DATASETS:-"eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101 stanford_cars sun397"}
 
 # ---------- 1. Python environment ----------
 [ -d "$VENV" ] || python -m venv "$VENV" --system-site-packages   # reuses preinstalled PyTorch

@@ -17,13 +17,13 @@ Tested on TU Wien JupyterHub (Python 3.11, PyTorch 2.15 + CUDA 13, NVIDIA T4 / V
 ~~~bash
 git clone git@github.com:res0nance1/clip-lora-reproduction.git ~/CLIP-LoRA
 cd ~/CLIP-LoRA
-bash setup/setup.sh                              # venv + requirements + 9 datasets (SUN397 optional) into ~/data
+bash setup/setup.sh                              # venv + requirements + all 10 datasets into ~/data (~50 GB)
 # or only the datasets you need:
 DATASETS="eurosat dtd" bash setup/setup.sh
 source ~/venvs/cliplora/bin/activate             # in every new terminal
 ~~~
 
-Available datasets: `eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101 stanford_cars` (+ optional `sun397`, ~37 GB).
+Available datasets: `eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101 stanford_cars sun397` (all 10 by default, ~50 GB in total, of which SUN397 is ~38 GB).
 The script skips datasets that are already downloaded. Exact package versions: [`setup/environment_freeze.txt`](setup/environment_freeze.txt).
 
 ## Running the experiments
@@ -62,12 +62,10 @@ Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Downlo
 | StanfordCars | `stanford_cars` | 196 | 8,041 | 1.9 GB |
 | SUN397 | `sun397` | 397 | 19,850 | 38 GB |
 
-`bash setup/setup.sh` downloads the first 9; SUN397 only on request (`DATASETS="sun397" bash setup/setup.sh`) because of its size.
-
 ### Why 10 of the 11 datasets
 
 The paper evaluates on 11 datasets. We use all of them **except ImageNet**:
-- ImageNet (ILSVRC 2012) is ~150 GB and requires registration; it is not available on the TU Wien JupyterHub cluster (we asked the lecturer).
+- ImageNet (ILSVRC 2012) is ~150 GB and requires registration.
 - With 1,000 classes, every training iteration passes 1,000 prompts through the (LoRA-adapted) text encoder, and evaluation uses 50,000 test images, so each run would cost several times more than on the other datasets.
 
 The remaining 10 datasets cover all task types of the paper (generic objects, fine-grained, textures, satellite, scenes, actions), so the reproduction still tests the paper's main claim. The paper's average over 11 datasets is therefore compared with the paper's numbers on the same 10 datasets.
@@ -121,7 +119,7 @@ clip/, datasets/, loralib/, main.py, lora.py, utils.py, run_utils.py   # origina
 
 ## Contributions
 
-- **Dmytro Panychuk:** environment setup, data pipeline (`setup/setup.sh`, replacement mirrors for dead dataset URLs, split verification), repository; reproduction runs; extension experiments; analysis and presentation.
+- **Dmytro Panychuk:** environment setup, data pipeline, repository; reproduction runs; extension experiments; analysis and presentation.
 - **MD Uthba Bin Anowar Binoy:** reproduction runs; extension experiments; analysis and presentation.
 - **Frederic Lechner:** reproduction runs; extension experiments; analysis and presentation.
 
