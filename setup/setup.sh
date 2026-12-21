@@ -9,7 +9,7 @@ set -e
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 DATA=${DATA:-$HOME/data}
 VENV=${VENV:-$HOME/venvs/cliplora}
-DATASETS=${DATASETS:-"eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101"}
+DATASETS=${DATASETS:-"eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101 stanford_cars"}
 
 # ---------- 1. Python environment ----------
 [ -d "$VENV" ] || python -m venv "$VENV" --system-site-packages   # reuses preinstalled PyTorch
@@ -95,6 +95,13 @@ get_ucf101() {
   cd "$DATA"
 }
 
+get_stanford_cars() {
+  # official Stanford URLs are dead -> unofficial CoOp-format mirror on Hugging Face
+  if [ -f stanford_cars/split_zhou_StanfordCars.json ]; then echo "skip"; return; fi
+  wget -c -O stanford_cars.zip "https://huggingface.co/zhengli97/prompt_learning_dataset/resolve/main/stanford_cars.zip"
+  unzip -q stanford_cars.zip && rm stanford_cars.zip
+}
+
 get_sun397() {
   if [ -f sun397/split_zhou_SUN397.json ]; then echo "skip"; return; fi
   mkdir -p sun397 && cd sun397
@@ -116,6 +123,7 @@ done
 [ -d caltech-101 ]    && ln -sfn caltech-101 Caltech101
 [ -d food-101 ]       && ln -sfn food-101 Food101
 [ -d ucf101 ]         && ln -sfn ucf101 UCF101
+[ -d stanford_cars ]  && ln -sfn stanford_cars StanfordCars
 [ -d sun397 ]         && ln -sfn sun397 SUN397
 
 echo "DONE. Data in $DATA:"

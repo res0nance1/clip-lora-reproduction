@@ -17,13 +17,13 @@ Tested on TU Wien JupyterHub (Python 3.11, PyTorch 2.15 + CUDA 13, NVIDIA T4 / V
 ~~~bash
 git clone git@github.com:res0nance1/clip-lora-reproduction.git ~/CLIP-LoRA
 cd ~/CLIP-LoRA
-bash setup/setup.sh                              # venv + requirements + all 8 datasets into ~/data
+bash setup/setup.sh                              # venv + requirements + all 9 datasets into ~/data
 # or only the datasets you need:
 DATASETS="eurosat dtd" bash setup/setup.sh
 source ~/venvs/cliplora/bin/activate             # in every new terminal
 ~~~
 
-Available datasets: `eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101` (+ optional `sun397`, ~37 GB).
+Available datasets: `eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101 stanford_cars` (+ optional `sun397`, ~37 GB).
 The script skips datasets that are already downloaded. Exact package versions: [`setup/environment_freeze.txt`](setup/environment_freeze.txt).
 
 ## Running the experiments
