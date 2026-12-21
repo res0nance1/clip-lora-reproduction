@@ -3,7 +3,7 @@
 source ~/venvs/cliplora/bin/activate
 cd ~/CLIP-LoRA
 mkdir -p logs
-DATASETS="${DATASETS:-eurosat dtd oxford_flowers oxford_pets caltech101}"
+DATASETS="${DATASETS:-eurosat dtd oxford_flowers oxford_pets caltech101 fgvc food101 ucf101}"
 for d in $DATASETS; do
  for k in 1 4 16; do
   for s in 1 2 3; do
