@@ -1,0 +1,18 @@
+nohup: ignoring input
+skip logs/eurosat_1s_s1.log
+2026-12-22 12:48:57 START eurosat 1-shot seed 2
+2026-12-22 12:53:19 END   **** Final test accuracy: 77.81. ****
+2026-12-22 12:53:19 START eurosat 1-shot seed 3
+2026-12-22 12:57:36 END   **** Final test accuracy: 63.27. ****
+2026-12-22 12:57:36 START eurosat 4-shot seed 1
+2026-12-22 13:09:55 END   **** Final test accuracy: 86.85. ****
+2026-12-22 13:09:55 START eurosat 4-shot seed 2
+2026-12-22 13:22:09 END   **** Final test accuracy: 85.27. ****
+2026-12-22 13:22:09 START eurosat 4-shot seed 3
+2026-12-22 13:36:00 END   **** Final test accuracy: 83.21. ****
+2026-12-22 13:36:00 START eurosat 16-shot seed 1
+2026-12-22 14:10:35 END   **** Final test accuracy: 91.10. ****
+2026-12-22 14:10:35 START eurosat 16-shot seed 2
+2026-12-22 14:44:48 END   **** Final test accuracy: 93.15. ****
+2026-12-22 14:44:48 START eurosat 16-shot seed 3
+2026-12-22 15:17:39 END   **** Final test accuracy: 93.28. ****

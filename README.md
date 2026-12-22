@@ -87,7 +87,7 @@ The remaining 10 datasets cover all task types of the paper (generic objects, fi
 
 | Dataset | Zero-shot (ours / paper) | 1-shot (ours / paper) | 4-shot (ours / paper) | 16-shot (ours / paper) |
 |---|---|---|---|---|
-| EuroSAT | 42.22 / 47.5 | 72.47* / 72.3 | – / 84.9 | – / 92.1 |
+| EuroSAT | 42.22 / 47.5 | 71.18 ± 7.36 / 72.3 | 85.11 ± 1.83 / 84.9 | 92.51 ± 1.22 / 92.1 |
 | DTD | – / 43.6 | – / 54.3 | – / 63.8 | – / 72.0 |
 | Flowers102 | – / 71.4 | – / 83.2 | – / 93.7 | – / 98.0 |
 | OxfordPets | – / 89.1 | – / 92.3 | – / 91.0 | – / 92.4 |
@@ -101,7 +101,6 @@ The remaining 10 datasets cover all task types of the paper (generic objects, fi
 
 Paper numbers: Table 2 of the paper (ViT-B/16).
 
-\* single seed so far.
 
 ### Extension
 
