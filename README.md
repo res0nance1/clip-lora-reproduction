@@ -52,7 +52,7 @@ Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Downlo
 | Dataset | `--dataset` | Classes | Test images | Size on disk |
 |---|---|---|---|---|
 | EuroSAT | `eurosat` | 10 | 8,100 | 0.1 GB |
-| DTD | `dtd` | 47 | 1,692 | 0.6 GB |
+| DTD | 44.50 / 43.6 | 54.10 ± 0.15 / 54.3 | 63.60 ± 0.41 / 63.8 | 71.75 ± 0.74 / 72.0 |
 | Flowers102 | `oxford_flowers` | 102 | 2,463 | 0.3 GB |
 | OxfordPets | `oxford_pets` | 37 | 3,669 | 0.8 GB |
 | Caltech101 | `caltech101` | 100 | 2,465 | 0.1 GB |
@@ -88,7 +88,7 @@ The remaining 10 datasets cover all task types of the paper (generic objects, fi
 | Dataset | Zero-shot (ours / paper) | 1-shot (ours / paper) | 4-shot (ours / paper) | 16-shot (ours / paper) |
 |---|---|---|---|---|
 | EuroSAT | 42.22 / 47.5 | 71.18 ± 7.36 / 72.3 | 85.11 ± 1.83 / 84.9 | 92.51 ± 1.22 / 92.1 |
-| DTD | – / 43.6 | – / 54.3 | – / 63.8 | – / 72.0 |
+| DTD | 44.50 / 43.6 | 54.10 ± 0.15 / 54.3 | 63.60 ± 0.41 / 63.8 | 71.75 ± 0.74 / 72.0 |
 | Flowers102 | – / 71.4 | – / 83.2 | – / 93.7 | – / 98.0 |
 | OxfordPets | – / 89.1 | – / 92.3 | – / 91.0 | – / 92.4 |
 | Caltech101 | – / 92.9 | – / 93.7 | – / 95.2 | – / 96.4 |
