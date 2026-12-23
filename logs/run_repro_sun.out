@@ -1,0 +1,19 @@
+nohup: ignoring input
+2026-12-23 07:59:19 START sun397 1-shot seed 1
+2026-12-23 08:05:32 END   **** Final test accuracy: 70.22. ****
+2026-12-23 08:05:32 START sun397 1-shot seed 2
+2026-12-23 08:11:44 END   **** Final test accuracy: 70.17. ****
+2026-12-23 08:11:44 START sun397 1-shot seed 3
+2026-12-23 08:17:53 END   **** Final test accuracy: 70.27. ****
+2026-12-23 08:17:53 START sun397 4-shot seed 1
+2026-12-23 08:33:23 END   **** Final test accuracy: 72.54. ****
+2026-12-23 08:33:23 START sun397 4-shot seed 2
+2026-12-23 08:48:45 END   **** Final test accuracy: 72.68. ****
+2026-12-23 08:48:45 START sun397 4-shot seed 3
+2026-12-23 09:04:09 END   **** Final test accuracy: 73.15. ****
+2026-12-23 09:04:09 START sun397 16-shot seed 1
+2026-12-23 09:55:48 END   **** Final test accuracy: 76.32. ****
+2026-12-23 09:55:48 START sun397 16-shot seed 2
+2026-12-23 10:47:14 END   **** Final test accuracy: 76.06. ****
+2026-12-23 10:47:15 START sun397 16-shot seed 3
+2026-12-23 11:38:34 END   **** Final test accuracy: 76.24. ****
