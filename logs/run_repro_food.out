@@ -1,0 +1,19 @@
+nohup: ignoring input
+2026-12-23 13:38:58 START food101 1-shot seed 1
+2026-12-23 13:44:41 END   **** Final test accuracy: 85.11. ****
+2026-12-23 13:44:41 START food101 1-shot seed 2
+2026-12-23 13:50:22 END   **** Final test accuracy: 84.76. ****
+2026-12-23 13:50:22 START food101 1-shot seed 3
+2026-12-23 13:56:00 END   **** Final test accuracy: 84.23. ****
+2026-12-23 13:56:00 START food101 4-shot seed 1
+2026-12-23 14:06:23 END   **** Final test accuracy: 82.56. ****
+2026-12-23 14:06:23 START food101 4-shot seed 2
+2026-12-23 14:16:37 END   **** Final test accuracy: 83.31. ****
+2026-12-23 14:16:37 START food101 4-shot seed 3
+2026-12-23 14:27:22 END   **** Final test accuracy: 82.76. ****
+2026-12-23 14:27:22 START food101 16-shot seed 1
+2026-12-23 14:55:18 END   **** Final test accuracy: 84.50. ****
+2026-12-23 14:55:18 START food101 16-shot seed 2
+2026-12-23 15:23:02 END   **** Final test accuracy: 84.16. ****
+2026-12-23 15:23:02 START food101 16-shot seed 3
+2026-12-23 15:50:49 END   **** Final test accuracy: 84.06. ****
