@@ -101,7 +101,7 @@ The remaining 10 datasets cover all task types of the paper (generic objects, fi
 
 Paper numbers: Table 2 of the paper (ViT-B/16).
 
-† StanfordCars 16-shot: all three seeds give exactly 86.33% (6,942 / 8,041 correct). The training curves differ between seeds (different few-shot samples), so this is a coincidence, not a seeding bug; see `logs/checks/` for an extra control run.
+† StanfordCars 16-shot: all three seeds give exactly 86.33% (6,942 / 8,041 correct). The training curves differ between seeds (different few-shot samples), so this is a coincidence, not a seeding bug; an extra control run with seed 4 (`logs/checks/stanford_cars_16s_s4.log`) gives 85.64%, confirming that seeds change the result. The main table keeps seeds 1-3, as in the paper.
 
 
 
