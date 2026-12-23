@@ -1,0 +1,19 @@
+nohup: ignoring input
+2026-12-23 19:16:57 START oxford_pets 1-shot seed 1
+2026-12-23 19:22:22 END   **** Final test accuracy: 92.01. ****
+2026-12-23 19:22:22 START oxford_pets 1-shot seed 2
+2026-12-23 19:27:12 END   **** Final test accuracy: 92.34. ****
+2026-12-23 19:27:12 START oxford_pets 1-shot seed 3
+2026-12-23 19:32:09 END   **** Final test accuracy: 91.55. ****
+2026-12-23 19:32:09 START oxford_pets 4-shot seed 1
+2026-12-23 19:43:09 END   **** Final test accuracy: 90.52. ****
+2026-12-23 19:43:09 START oxford_pets 4-shot seed 2
+2026-12-23 19:54:30 END   **** Final test accuracy: 90.43. ****
+2026-12-23 19:54:30 START oxford_pets 4-shot seed 3
+2026-12-23 20:05:27 END   **** Final test accuracy: 90.76. ****
+2026-12-23 20:05:27 START oxford_pets 16-shot seed 1
+2026-12-23 20:31:59 END   **** Final test accuracy: 91.61. ****
+2026-12-23 20:31:59 START oxford_pets 16-shot seed 2
+2026-12-23 20:58:33 END   **** Final test accuracy: 92.26. ****
+2026-12-23 20:58:33 START oxford_pets 16-shot seed 3
+2026-12-23 21:23:59 END   **** Final test accuracy: 93.10. ****
