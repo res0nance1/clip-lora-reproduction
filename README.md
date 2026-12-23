@@ -59,7 +59,7 @@ Splits are the fixed CoOp splits (`split_zhou_*.json`) used by the paper. Downlo
 | FGVC Aircraft | 23.85 / 24.7 | 30.25 ± 1.49 / 30.2 | 37.89 ± 1.94 / 37.9 | 55.03 ± 0.29 / 54.7 |
 | Food101 | 85.25 / 86.1 | 84.70 ± 0.44 / 84.3 | 82.88 ± 0.39 / 82.7 | 84.24 ± 0.23 / 84.2 |
 | UCF101 | `ucf101` | 101 | 3,783 | 0.1 GB |
-| StanfordCars | `stanford_cars` | 196 | 8,041 | 1.9 GB |
+| StanfordCars | 65.51 / 65.3 | 69.81 ± 0.52 / 70.1 | 77.13 ± 0.23 / 77.4 | 86.33 ± 0.00† / 86.3 |
 | SUN397 | 62.61 / 62.6 | 70.22 ± 0.05 / 70.4 | 72.79 ± 0.32 / 72.8 | 76.21 ± 0.13 / 76.1 |
 
 ### Why 10 of the 11 datasets
@@ -95,11 +95,14 @@ The remaining 10 datasets cover all task types of the paper (generic objects, fi
 | FGVC Aircraft | 23.85 / 24.7 | 30.25 ± 1.49 / 30.2 | 37.89 ± 1.94 / 37.9 | 55.03 ± 0.29 / 54.7 |
 | Food101 | 85.25 / 86.1 | 84.70 ± 0.44 / 84.3 | 82.88 ± 0.39 / 82.7 | 84.24 ± 0.23 / 84.2 |
 | UCF101 | – / 66.7 | – / 76.3 | – / 81.1 | – / 86.7 |
-| StanfordCars | – / 65.3 | – / 70.1 | – / 77.4 | – / 86.3 |
+| StanfordCars | 65.51 / 65.3 | 69.81 ± 0.52 / 70.1 | 77.13 ± 0.23 / 77.4 | 86.33 ± 0.00† / 86.3 |
 | SUN397 | 62.61 / 62.6 | 70.22 ± 0.05 / 70.4 | 72.79 ± 0.32 / 72.8 | 76.21 ± 0.13 / 76.1 |
 | *ImageNet (not run)* | – / 66.7 | – / 70.4 | – / 71.4 | – / 73.6 |
 
 Paper numbers: Table 2 of the paper (ViT-B/16).
+
+† StanfordCars 16-shot: all three seeds give exactly 86.33% (6,942 / 8,041 correct). The training curves differ between seeds (different few-shot samples), so this is a coincidence, not a seeding bug; see `logs/checks/` for an extra control run.
+
 
 
 ### Extension
