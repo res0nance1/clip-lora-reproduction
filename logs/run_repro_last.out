@@ -1,0 +1,19 @@
+nohup: ignoring input
+2026-12-25 10:29:09 START caltech101 1-shot seed 1
+2026-12-25 10:31:50 END   **** Final test accuracy: 93.91. ****
+2026-12-25 10:31:50 START caltech101 1-shot seed 2
+2026-12-25 10:34:33 END   **** Final test accuracy: 93.83. ****
+2026-12-25 10:34:33 START caltech101 1-shot seed 3
+2026-12-25 10:37:17 END   **** Final test accuracy: 93.87. ****
+2026-12-25 10:37:17 START caltech101 4-shot seed 1
+2026-12-25 10:44:38 END   **** Final test accuracy: 94.93. ****
+2026-12-25 10:44:38 START caltech101 4-shot seed 2
+2026-12-25 10:51:55 END   **** Final test accuracy: 94.81. ****
+2026-12-25 10:51:55 START caltech101 4-shot seed 3
+2026-12-25 10:59:10 END   **** Final test accuracy: 95.17. ****
+2026-12-25 10:59:10 START caltech101 16-shot seed 1
+2026-12-25 11:23:08 END   **** Final test accuracy: 96.39. ****
+2026-12-25 11:23:08 START caltech101 16-shot seed 2
+2026-12-25 11:47:04 END   **** Final test accuracy: 95.94. ****
+2026-12-25 11:47:04 START caltech101 16-shot seed 3
+2026-12-25 12:11:07 END   **** Final test accuracy: 95.98. ****
