@@ -108,7 +108,27 @@ Paper numbers: Table 2 of the paper (ViT-B/16).
 
 ### Extension
 
-*In progress.*
+#### C. LoRA on value + output instead of query + key + value (4-shot, 3 seeds)
+
+The paper's ablation (Sec. 6, Fig. 3; ImageNet, StanfordCars, EuroSAT) recommends adapting the value and output matrices, but the main results (Table 2) use query, key and value. We ran W_v + W_o (`--params v o`, everything else unchanged: r=2, all layers, both encoders) on all 10 datasets and compare with our own q,k,v reproduction runs (same code, GPU and seeds).
+
+| Dataset | q, k, v (ours) | v, o | Δ |
+|---|---|---|---|
+| EuroSAT | 85.11 ± 1.83 | 83.79 ± 1.54 | −1.32 |
+| DTD | 63.60 ± 0.41 | 63.65 ± 0.57 | +0.06 |
+| Caltech101 | 94.97 ± 0.18 | 94.93 ± 0.35 | −0.04 |
+| UCF101 | 81.22 ± 1.58 | 80.28 ± 0.80 | −0.94 |
+| Flowers102 | 93.52 ± 0.58 | 93.83 ± 0.51 | +0.31 |
+| OxfordPets | 90.57 ± 0.17 | 90.56 ± 0.30 | −0.01 |
+| FGVC Aircraft | 37.89 ± 1.94 | 37.03 ± 0.82 | −0.86 |
+| StanfordCars | 77.13 ± 0.23 | 76.80 ± 0.53 | −0.32 |
+| Food101 | 82.88 ± 0.39 | 82.23 ± 0.48 | −0.65 |
+| SUN397 | 72.79 ± 0.32 | 72.18 ± 0.29 | −0.61 |
+| **Average** | **77.97** | **77.53** | **−0.44** |
+
+**Finding:** v,o is worse on 7 of 10 datasets and −0.44 on average, including EuroSAT and StanfordCars from the paper's own ablation. Most per-dataset differences are within the seed standard deviation, but the direction is consistent. The q,k,v configuration used for the paper's main results is therefore the better default on these datasets. Note that v,o has 2/3 of the LoRA parameters of q,k,v.
+
+Script: `scripts/run_ablation_vo.sh`, logs: `logs/ablation/vo/`.
 
 ## Repository structure
 
