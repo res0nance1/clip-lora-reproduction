@@ -1,0 +1,19 @@
+nohup: ignoring input
+2026-12-25 12:25:23 START ucf101 1-shot seed 1
+2026-12-25 12:28:08 END   **** Final test accuracy: 75.34. ****
+2026-12-25 12:28:08 START ucf101 1-shot seed 2
+2026-12-25 12:30:52 END   **** Final test accuracy: 76.26. ****
+2026-12-25 12:30:52 START ucf101 1-shot seed 3
+2026-12-25 12:33:37 END   **** Final test accuracy: 76.66. ****
+2026-12-25 12:33:37 START ucf101 4-shot seed 1
+2026-12-25 12:40:59 END   **** Final test accuracy: 79.51. ****
+2026-12-25 12:40:59 START ucf101 4-shot seed 2
+2026-12-25 12:48:19 END   **** Final test accuracy: 82.63. ****
+2026-12-25 12:48:19 START ucf101 4-shot seed 3
+2026-12-25 12:55:41 END   **** Final test accuracy: 81.52. ****
+2026-12-25 12:55:41 START ucf101 16-shot seed 1
+2026-12-25 13:19:45 END   **** Final test accuracy: 86.02. ****
+2026-12-25 13:19:45 START ucf101 16-shot seed 2
+2026-12-25 13:43:48 END   **** Final test accuracy: 86.20. ****
+2026-12-25 13:43:48 START ucf101 16-shot seed 3
+2026-12-25 14:07:46 END   **** Final test accuracy: 86.86. ****
