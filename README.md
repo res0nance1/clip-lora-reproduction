@@ -148,6 +148,31 @@ On EuroSAT the seed std is large (1.5–3), so only large differences are meanin
 
 Script: `scripts/run_ablation_A.sh`, logs: `logs/ablation/A/`.
 
+#### D. Regularization on the datasets where CLIP-LoRA underperforms (4-shot, 3 seeds)
+
+The paper notes that CLIP-LoRA underperforms on Food101 and OxfordPets and attributes this to the lack of explicit regularization. We reproduced the issue (Food101: all few-shot results below zero-shot; OxfordPets: 4-shot below 1-shot) and test stronger regularization through existing arguments only: dropout before LoRA, fewer iterations, lower learning rate. DTD (where LoRA helps a lot) is a control.
+
+| Config | Food101 | OxfordPets | DTD (control) |
+|---|---|---|---|
+| zero-shot CLIP | 85.25 | 88.23 | 44.50 |
+| **baseline** (dropout 0.25, 500×K iters, lr 2e-4) | **82.88 ± 0.39** | **90.57 ± 0.17** | **63.60 ± 0.41** |
+| dropout 0.5 | 83.31 ± 0.31 | 91.02 ± 0.20 | 63.28 ± 0.59 |
+| dropout 0.75 | 83.85 ± 0.32 | 92.01 ± 0.25 | 63.71 ± 0.60 |
+| 250×K iters | 84.68 ± 0.20 | 92.51 ± 0.48 | 63.45 ± 0.36 |
+| 100×K iters | **86.34 ± 0.28** | **93.24 ± 0.65** | 64.05 ± 0.83 |
+| lr 1e-4 | 84.51 ± 0.26 | 92.48 ± 0.37 | 63.67 ± 0.48 |
+| lr 5e-5 | 85.78 ± 0.39 | 93.09 ± 0.64 | 63.71 ± 1.12 |
+
+**Findings:**
+- The paper's explanation is supported: stronger regularization fixes both problem datasets. With 100×K iterations Food101 improves by +3.5 and is now above zero-shot (+1.1); OxfordPets improves by +2.7.
+- On the control dataset DTD no setting hurts (all within seed noise).
+- Explicit regularization (dropout) helps only a little; training *less* (fewer iterations or a lower learning rate) helps most. Our interpretation: the less LoRA moves CLIP away from its pre-trained weights, the more of CLIP's general knowledge is kept — this matters most where zero-shot CLIP is already strong.
+- So at 4 shots the paper's fixed schedule (500×K iterations) over-trains: a 5× shorter schedule is better or equal on all three datasets (and 5× faster).
+
+**Caveat:** configurations were compared on the test set (no validation-based selection), so the gains are optimistic; only 4-shot and three datasets were tested.
+
+Script: `scripts/run_ablation_D.sh`, logs: `logs/ablation/D/`.
+
 #### C. LoRA on value + output instead of query + key + value (4-shot, 3 seeds)
 
 The paper's ablation (Sec. 6, Fig. 3; ImageNet, StanfordCars, EuroSAT) recommends adapting the value and output matrices, but the main results (Table 2) use query, key and value. We ran W_v + W_o (`--params v o`, everything else unchanged: r=2, all layers, both encoders) on all 10 datasets and compare with our own q,k,v reproduction runs (same code, GPU and seeds).
