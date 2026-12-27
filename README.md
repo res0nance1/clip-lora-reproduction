@@ -167,11 +167,36 @@ The paper notes that CLIP-LoRA underperforms on Food101 and OxfordPets and attri
 - The paper's explanation is supported: stronger regularization fixes both problem datasets. With 100×K iterations Food101 improves by +3.5 and is now above zero-shot (+1.1); OxfordPets improves by +2.7.
 - On the control dataset DTD no setting hurts (all within seed noise).
 - Explicit regularization (dropout) helps only a little; training *less* (fewer iterations or a lower learning rate) helps most. Our interpretation: the less LoRA moves CLIP away from its pre-trained weights, the more of CLIP's general knowledge is kept — this matters most where zero-shot CLIP is already strong.
-- So at 4 shots the paper's fixed schedule (500×K iterations) over-trains: a 5× shorter schedule is better or equal on all three datasets (and 5× faster).
+- On these three datasets a 5× shorter schedule is better or equal — but D2 below shows that this does **not** generalize to the other datasets.
 
 **Caveat:** configurations were compared on the test set (no validation-based selection), so the gains are optimistic; only 4-shot and three datasets were tested.
 
 Script: `scripts/run_ablation_D.sh`, logs: `logs/ablation/D/`.
+
+#### D2. Does the shorter schedule generalize? 100×K iterations on all 10 datasets (4 and 16 shots, 3 seeds)
+
+| Dataset | Zero-shot | 4-shot 500×K (ours) | 4-shot 100×K | Δ | 16-shot 500×K (ours) | 16-shot 100×K | Δ |
+|---|---|---|---|---|---|---|---|
+| EuroSAT | 42.22 | 85.11 ± 1.83 | 85.54 ± 2.35 | +0.43 | 92.51 ± 1.22 | 92.54 ± 1.22 | +0.03 |
+| DTD | 44.50 | 63.60 ± 0.41 | 64.05 ± 0.83 | +0.45 | 71.75 ± 0.74 | 72.77 ± 0.55 | +1.02 |
+| Caltech101 | 93.31 | 94.97 ± 0.18 | 95.16 ± 0.16 | +0.19 | 96.10 ± 0.25 | 96.11 ± 0.26 | +0.00 |
+| UCF101 | 65.19 | 81.22 ± 1.58 | 79.73 ± 0.45 | −1.49 | 86.36 ± 0.44 | 85.76 ± 0.34 | −0.60 |
+| Flowers102 | 67.40 | 93.52 ± 0.58 | 88.86 ± 1.02 | −4.66 | 97.96 ± 0.08 | 96.89 ± 0.16 | −1.07 |
+| OxfordPets | 88.23 | 90.57 ± 0.17 | 93.24 ± 0.65 | +2.67 | 92.32 ± 0.75 | 94.28 ± 0.05 | +1.95 |
+| FGVC Aircraft | 23.85 | 37.89 ± 1.94 | 35.06 ± 0.30 | −2.83 | 55.03 ± 0.29 | 48.10 ± 0.60 | −6.93 |
+| StanfordCars | 65.51 | 77.13 ± 0.23 | 72.11 ± 0.49 | −5.02 | 86.33 ± 0.00 | 80.75 ± 0.37 | −5.58 |
+| Food101 | 85.25 | 82.88 ± 0.39 | 86.34 ± 0.28 | +3.47 | 84.24 ± 0.23 | 86.93 ± 0.09 | +2.69 |
+| SUN397 | 62.61 | 72.79 ± 0.32 | 71.45 ± 0.13 | −1.34 | 76.21 ± 0.13 | 75.68 ± 0.13 | −0.53 |
+| **Average** | | **77.97** | **77.15** | **−0.81** | **83.88** | **82.98** | **−0.90** |
+
+**Findings:**
+- The shorter schedule is **worse on average** (−0.8 / −0.9): the paper's fixed 500×K schedule is the better compromise across datasets.
+- The effect is strongly dataset-dependent (up to ±7 points): it helps where CLIP already knows the domain (Food101, OxfordPets), does not matter on EuroSAT, DTD, Caltech101, and hurts fine-grained datasets where LoRA has to learn a lot (StanfordCars, FGVC Aircraft, Flowers102).
+- A likely second factor: the number of iterations does not depend on the number of classes, so a short schedule still gives many passes over each image for EuroSAT (10 classes) but very few for StanfordCars (196 classes).
+- Lesson: the conclusion from extension D (3 datasets) did not generalize; only the evaluation on all 10 datasets revealed the trade-off. The paper's explanation for Food101/OxfordPets (missing regularization) is supported, but the fix is dataset-specific — fixed hyperparameters come at a cost on individual datasets.
+- Possible future work: define the schedule in epochs instead of iterations, or select the training length on the validation set.
+
+Script: `scripts/run_ablation_D2.sh`, logs: `logs/ablation/D2/`.
 
 #### C. LoRA on value + output instead of query + key + value (4-shot, 3 seeds)
 
