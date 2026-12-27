@@ -1,0 +1,112 @@
+nohup: ignoring input
+2026-12-27 15:19:15 START eurosat 4-shot seed 1 iters-100
+2026-12-27 15:22:27 END   **** Final test accuracy: 87.89. ****
+2026-12-27 15:22:27 START eurosat 4-shot seed 2 iters-100
+2026-12-27 15:25:36 END   **** Final test accuracy: 85.53. ****
+2026-12-27 15:25:36 START eurosat 4-shot seed 3 iters-100
+2026-12-27 15:28:47 END   **** Final test accuracy: 83.20. ****
+skip logs/ablation/D2/dtd_4s_s1_iters-100.log
+skip logs/ablation/D2/dtd_4s_s2_iters-100.log
+skip logs/ablation/D2/dtd_4s_s3_iters-100.log
+2026-12-27 15:28:47 START caltech101 4-shot seed 1 iters-100
+2026-12-27 15:30:50 END   **** Final test accuracy: 95.25. ****
+2026-12-27 15:30:50 START caltech101 4-shot seed 2 iters-100
+2026-12-27 15:32:51 END   **** Final test accuracy: 94.97. ****
+2026-12-27 15:32:51 START caltech101 4-shot seed 3 iters-100
+2026-12-27 15:34:49 END   **** Final test accuracy: 95.25. ****
+2026-12-27 15:34:49 START ucf101 4-shot seed 1 iters-100
+2026-12-27 15:36:52 END   **** Final test accuracy: 79.28. ****
+2026-12-27 15:36:52 START ucf101 4-shot seed 2 iters-100
+2026-12-27 15:38:54 END   **** Final test accuracy: 80.17. ****
+2026-12-27 15:38:54 START ucf101 4-shot seed 3 iters-100
+2026-12-27 15:40:55 END   **** Final test accuracy: 79.75. ****
+2026-12-27 15:40:55 START oxford_flowers 4-shot seed 1 iters-100
+2026-12-27 15:43:00 END   **** Final test accuracy: 89.93. ****
+2026-12-27 15:43:00 START oxford_flowers 4-shot seed 2 iters-100
+2026-12-27 15:45:05 END   **** Final test accuracy: 88.75. ****
+2026-12-27 15:45:05 START oxford_flowers 4-shot seed 3 iters-100
+2026-12-27 15:47:11 END   **** Final test accuracy: 87.90. ****
+skip logs/ablation/D2/oxford_pets_4s_s1_iters-100.log
+skip logs/ablation/D2/oxford_pets_4s_s2_iters-100.log
+skip logs/ablation/D2/oxford_pets_4s_s3_iters-100.log
+2026-12-27 15:47:11 START fgvc 4-shot seed 1 iters-100
+2026-12-27 15:49:34 END   **** Final test accuracy: 35.40. ****
+2026-12-27 15:49:34 START fgvc 4-shot seed 2 iters-100
+2026-12-27 15:51:50 END   **** Final test accuracy: 34.95. ****
+2026-12-27 15:51:50 START fgvc 4-shot seed 3 iters-100
+2026-12-27 15:54:03 END   **** Final test accuracy: 34.83. ****
+2026-12-27 15:54:03 START stanford_cars 4-shot seed 1 iters-100
+2026-12-27 15:56:44 END   **** Final test accuracy: 71.61. ****
+2026-12-27 15:56:44 START stanford_cars 4-shot seed 2 iters-100
+2026-12-27 15:59:17 END   **** Final test accuracy: 72.12. ****
+2026-12-27 15:59:17 START stanford_cars 4-shot seed 3 iters-100
+2026-12-27 16:01:47 END   **** Final test accuracy: 72.59. ****
+skip logs/ablation/D2/food101_4s_s1_iters-100.log
+skip logs/ablation/D2/food101_4s_s2_iters-100.log
+skip logs/ablation/D2/food101_4s_s3_iters-100.log
+2026-12-27 16:01:47 START sun397 4-shot seed 1 iters-100
+2026-12-27 16:07:02 END   **** Final test accuracy: 71.30. ****
+2026-12-27 16:07:02 START sun397 4-shot seed 2 iters-100
+2026-12-27 16:12:11 END   **** Final test accuracy: 71.54. ****
+2026-12-27 16:12:11 START sun397 4-shot seed 3 iters-100
+2026-12-27 16:17:22 END   **** Final test accuracy: 71.50. ****
+2026-12-27 16:17:22 START eurosat 16-shot seed 1 iters-100
+2026-12-27 16:24:06 END   **** Final test accuracy: 91.17. ****
+2026-12-27 16:24:06 START eurosat 16-shot seed 2 iters-100
+2026-12-27 16:31:06 END   **** Final test accuracy: 92.91. ****
+2026-12-27 16:31:06 START eurosat 16-shot seed 3 iters-100
+2026-12-27 16:38:07 END   **** Final test accuracy: 93.53. ****
+2026-12-27 16:38:07 START dtd 16-shot seed 1 iters-100
+2026-12-27 16:43:07 END   **** Final test accuracy: 73.23. ****
+2026-12-27 16:43:07 START dtd 16-shot seed 2 iters-100
+2026-12-27 16:48:04 END   **** Final test accuracy: 72.93. ****
+2026-12-27 16:48:04 START dtd 16-shot seed 3 iters-100
+2026-12-27 16:53:03 END   **** Final test accuracy: 72.16. ****
+2026-12-27 16:53:03 START caltech101 16-shot seed 1 iters-100
+2026-12-27 16:58:19 END   **** Final test accuracy: 96.19. ****
+2026-12-27 16:58:19 START caltech101 16-shot seed 2 iters-100
+2026-12-27 17:03:36 END   **** Final test accuracy: 95.82. ****
+2026-12-27 17:03:36 START caltech101 16-shot seed 3 iters-100
+2026-12-27 17:08:47 END   **** Final test accuracy: 96.31. ****
+2026-12-27 17:08:47 START ucf101 16-shot seed 1 iters-100
+2026-12-27 17:14:03 END   **** Final test accuracy: 85.38. ****
+2026-12-27 17:14:04 START ucf101 16-shot seed 2 iters-100
+2026-12-27 17:19:22 END   **** Final test accuracy: 85.88. ****
+2026-12-27 17:19:22 START ucf101 16-shot seed 3 iters-100
+2026-12-27 17:24:38 END   **** Final test accuracy: 86.02. ****
+2026-12-27 17:24:38 START oxford_flowers 16-shot seed 1 iters-100
+2026-12-27 17:30:02 END   **** Final test accuracy: 97.00. ****
+2026-12-27 17:30:02 START oxford_flowers 16-shot seed 2 iters-100
+2026-12-27 17:35:25 END   **** Final test accuracy: 96.71. ****
+2026-12-27 17:35:25 START oxford_flowers 16-shot seed 3 iters-100
+2026-12-27 17:40:48 END   **** Final test accuracy: 96.95. ****
+2026-12-27 17:40:48 START oxford_pets 16-shot seed 1 iters-100
+2026-12-27 17:45:47 END   **** Final test accuracy: 94.25. ****
+2026-12-27 17:45:47 START oxford_pets 16-shot seed 2 iters-100
+2026-12-27 17:50:53 END   **** Final test accuracy: 94.33. ****
+2026-12-27 17:50:53 START oxford_pets 16-shot seed 3 iters-100
+2026-12-27 17:55:51 END   **** Final test accuracy: 94.25. ****
+2026-12-27 17:55:51 START fgvc 16-shot seed 1 iters-100
+2026-12-27 18:01:32 END   **** Final test accuracy: 48.78. ****
+2026-12-27 18:01:32 START fgvc 16-shot seed 2 iters-100
+2026-12-27 18:07:16 END   **** Final test accuracy: 47.67. ****
+2026-12-27 18:07:16 START fgvc 16-shot seed 3 iters-100
+2026-12-27 18:12:53 END   **** Final test accuracy: 47.85. ****
+2026-12-27 18:12:53 START stanford_cars 16-shot seed 1 iters-100
+2026-12-27 18:20:09 END   **** Final test accuracy: 80.33. ****
+2026-12-27 18:20:09 START stanford_cars 16-shot seed 2 iters-100
+2026-12-27 18:27:17 END   **** Final test accuracy: 80.92. ****
+2026-12-27 18:27:17 START stanford_cars 16-shot seed 3 iters-100
+2026-12-27 18:34:26 END   **** Final test accuracy: 81.01. ****
+2026-12-27 18:34:26 START food101 16-shot seed 1 iters-100
+2026-12-27 18:40:59 END   **** Final test accuracy: 86.96. ****
+2026-12-27 18:40:59 START food101 16-shot seed 2 iters-100
+2026-12-27 18:47:29 END   **** Final test accuracy: 86.83. ****
+2026-12-27 18:47:29 START food101 16-shot seed 3 iters-100
+2026-12-27 18:54:00 END   **** Final test accuracy: 87.00. ****
+2026-12-27 18:54:00 START sun397 16-shot seed 1 iters-100
+2026-12-27 19:06:16 END   **** Final test accuracy: 75.53. ****
+2026-12-27 19:06:16 START sun397 16-shot seed 2 iters-100
+2026-12-27 19:18:35 END   **** Final test accuracy: 75.71. ****
+2026-12-27 19:18:35 START sun397 16-shot seed 3 iters-100
+2026-12-27 19:30:51 END   **** Final test accuracy: 75.79. ****
