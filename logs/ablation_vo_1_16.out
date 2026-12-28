@@ -1,0 +1,121 @@
+nohup: ignoring input
+2026-12-27 19:36:31 START eurosat 1-shot seed 1 params=v,o
+2026-12-27 19:40:42 END   **** Final test accuracy: 70.27. ****
+2026-12-27 19:40:42 START eurosat 1-shot seed 2 params=v,o
+2026-12-27 19:44:59 END   **** Final test accuracy: 75.68. ****
+2026-12-27 19:44:59 START eurosat 1-shot seed 3 params=v,o
+2026-12-27 19:49:42 END   **** Final test accuracy: 61.72. ****
+2026-12-27 19:49:42 START dtd 1-shot seed 1 params=v,o
+2026-12-27 19:53:14 END   **** Final test accuracy: 54.08. ****
+2026-12-27 19:53:14 START dtd 1-shot seed 2 params=v,o
+2026-12-27 19:56:54 END   **** Final test accuracy: 51.95. ****
+2026-12-27 19:56:54 START dtd 1-shot seed 3 params=v,o
+2026-12-27 20:00:25 END   **** Final test accuracy: 54.31. ****
+2026-12-27 20:00:25 START caltech101 1-shot seed 1 params=v,o
+2026-12-27 20:03:11 END   **** Final test accuracy: 94.00. ****
+2026-12-27 20:03:11 START caltech101 1-shot seed 2 params=v,o
+2026-12-27 20:05:55 END   **** Final test accuracy: 93.43. ****
+2026-12-27 20:05:55 START caltech101 1-shot seed 3 params=v,o
+2026-12-27 20:08:46 END   **** Final test accuracy: 93.43. ****
+2026-12-27 20:08:46 START ucf101 1-shot seed 1 params=v,o
+2026-12-27 20:11:31 END   **** Final test accuracy: 76.13. ****
+2026-12-27 20:11:31 START ucf101 1-shot seed 2 params=v,o
+2026-12-27 20:14:18 END   **** Final test accuracy: 75.55. ****
+2026-12-27 20:14:18 START ucf101 1-shot seed 3 params=v,o
+2026-12-27 20:17:09 END   **** Final test accuracy: 77.00. ****
+2026-12-27 20:17:09 START oxford_flowers 1-shot seed 1 params=v,o
+2026-12-27 20:20:09 END   **** Final test accuracy: 81.89. ****
+2026-12-27 20:20:09 START oxford_flowers 1-shot seed 2 params=v,o
+2026-12-27 20:23:04 END   **** Final test accuracy: 84.37. ****
+2026-12-27 20:23:04 START oxford_flowers 1-shot seed 3 params=v,o
+2026-12-27 20:25:58 END   **** Final test accuracy: 82.87. ****
+2026-12-27 20:25:58 START oxford_pets 1-shot seed 1 params=v,o
+2026-12-27 20:29:26 END   **** Final test accuracy: 91.22. ****
+2026-12-27 20:29:26 START oxford_pets 1-shot seed 2 params=v,o
+2026-12-27 20:32:57 END   **** Final test accuracy: 90.41. ****
+2026-12-27 20:32:57 START oxford_pets 1-shot seed 3 params=v,o
+2026-12-27 20:36:29 END   **** Final test accuracy: 92.12. ****
+2026-12-27 20:36:29 START fgvc 1-shot seed 1 params=v,o
+2026-12-27 20:39:53 END   **** Final test accuracy: 29.10. ****
+2026-12-27 20:39:53 START fgvc 1-shot seed 2 params=v,o
+2026-12-27 20:43:16 END   **** Final test accuracy: 29.91. ****
+2026-12-27 20:43:16 START fgvc 1-shot seed 3 params=v,o
+2026-12-27 20:46:38 END   **** Final test accuracy: 29.67. ****
+2026-12-27 20:46:38 START stanford_cars 1-shot seed 1 params=v,o
+2026-12-27 20:49:58 END   **** Final test accuracy: 69.76. ****
+2026-12-27 20:49:58 START stanford_cars 1-shot seed 2 params=v,o
+2026-12-27 20:53:20 END   **** Final test accuracy: 69.78. ****
+2026-12-27 20:53:20 START stanford_cars 1-shot seed 3 params=v,o
+2026-12-27 20:56:41 END   **** Final test accuracy: 69.22. ****
+2026-12-27 20:56:42 START food101 1-shot seed 1 params=v,o
+2026-12-27 21:00:45 END   **** Final test accuracy: 84.68. ****
+2026-12-27 21:00:45 START food101 1-shot seed 2 params=v,o
+2026-12-27 21:04:50 END   **** Final test accuracy: 84.43. ****
+2026-12-27 21:04:50 START food101 1-shot seed 3 params=v,o
+2026-12-27 21:08:54 END   **** Final test accuracy: 83.79. ****
+2026-12-27 21:08:54 START sun397 1-shot seed 1 params=v,o
+2026-12-27 21:14:56 END   **** Final test accuracy: 69.43. ****
+2026-12-27 21:14:56 START sun397 1-shot seed 2 params=v,o
+2026-12-27 21:20:53 END   **** Final test accuracy: 69.17. ****
+2026-12-27 21:20:53 START sun397 1-shot seed 3 params=v,o
+2026-12-27 21:26:51 END   **** Final test accuracy: 68.98. ****
+2026-12-27 21:26:51 START eurosat 16-shot seed 1 params=v,o
+2026-12-27 21:58:18 END   **** Final test accuracy: 90.62. ****
+2026-12-27 21:58:18 START eurosat 16-shot seed 2 params=v,o
+2026-12-27 22:31:07 END   **** Final test accuracy: 92.72. ****
+2026-12-27 22:31:07 START eurosat 16-shot seed 3 params=v,o
+2026-12-27 23:01:32 END   **** Final test accuracy: 93.05. ****
+2026-12-27 23:01:32 START dtd 16-shot seed 1 params=v,o
+2026-12-27 23:22:08 END   **** Final test accuracy: 71.45. ****
+2026-12-27 23:22:08 START dtd 16-shot seed 2 params=v,o
+2026-12-27 23:42:38 END   **** Final test accuracy: 72.28. ****
+2026-12-27 23:42:38 START dtd 16-shot seed 3 params=v,o
+2026-12-28 00:03:29 END   **** Final test accuracy: 72.40. ****
+2026-12-28 00:03:29 START caltech101 16-shot seed 1 params=v,o
+2026-12-28 00:26:00 END   **** Final test accuracy: 96.15. ****
+2026-12-28 00:26:00 START caltech101 16-shot seed 2 params=v,o
+2026-12-28 00:48:45 END   **** Final test accuracy: 96.51. ****
+2026-12-28 00:48:45 START caltech101 16-shot seed 3 params=v,o
+2026-12-28 01:11:38 END   **** Final test accuracy: 96.31. ****
+2026-12-28 01:11:38 START ucf101 16-shot seed 1 params=v,o
+2026-12-28 01:34:36 END   **** Final test accuracy: 85.33. ****
+2026-12-28 01:34:36 START ucf101 16-shot seed 2 params=v,o
+2026-12-28 01:57:11 END   **** Final test accuracy: 85.99. ****
+2026-12-28 01:57:11 START ucf101 16-shot seed 3 params=v,o
+2026-12-28 02:20:06 END   **** Final test accuracy: 86.15. ****
+2026-12-28 02:20:06 START oxford_flowers 16-shot seed 1 params=v,o
+2026-12-28 02:43:16 END   **** Final test accuracy: 97.81. ****
+2026-12-28 02:43:16 START oxford_flowers 16-shot seed 2 params=v,o
+2026-12-28 03:06:34 END   **** Final test accuracy: 97.69. ****
+2026-12-28 03:06:34 START oxford_flowers 16-shot seed 3 params=v,o
+2026-12-28 03:29:39 END   **** Final test accuracy: 98.38. ****
+2026-12-28 03:29:39 START oxford_pets 16-shot seed 1 params=v,o
+2026-12-28 03:51:03 END   **** Final test accuracy: 92.15. ****
+2026-12-28 03:51:03 START oxford_pets 16-shot seed 2 params=v,o
+2026-12-28 04:12:32 END   **** Final test accuracy: 92.56. ****
+2026-12-28 04:12:32 START oxford_pets 16-shot seed 3 params=v,o
+2026-12-28 04:33:24 END   **** Final test accuracy: 92.80. ****
+2026-12-28 04:33:24 START fgvc 16-shot seed 1 params=v,o
+2026-12-28 04:57:21 END   **** Final test accuracy: 54.85. ****
+2026-12-28 04:57:21 START fgvc 16-shot seed 2 params=v,o
+2026-12-28 05:21:09 END   **** Final test accuracy: 55.42. ****
+2026-12-28 05:21:09 START fgvc 16-shot seed 3 params=v,o
+2026-12-28 05:45:10 END   **** Final test accuracy: 52.84. ****
+2026-12-28 05:45:10 START stanford_cars 16-shot seed 1 params=v,o
+2026-12-28 06:15:41 END   **** Final test accuracy: 86.27. ****
+2026-12-28 06:15:41 START stanford_cars 16-shot seed 2 params=v,o
+2026-12-28 06:46:29 END   **** Final test accuracy: 85.98. ****
+2026-12-28 06:46:29 START stanford_cars 16-shot seed 3 params=v,o
+2026-12-28 07:16:56 END   **** Final test accuracy: 86.37. ****
+2026-12-28 07:16:56 START food101 16-shot seed 1 params=v,o
+2026-12-28 07:41:27 END   **** Final test accuracy: 84.28. ****
+2026-12-28 07:41:27 START food101 16-shot seed 2 params=v,o
+2026-12-28 08:05:47 END   **** Final test accuracy: 84.41. ****
+2026-12-28 08:05:47 START food101 16-shot seed 3 params=v,o
+2026-12-28 08:30:15 END   **** Final test accuracy: 83.88. ****
+2026-12-28 08:30:15 START sun397 16-shot seed 1 params=v,o
+2026-12-28 09:18:22 END   **** Final test accuracy: 75.97. ****
+2026-12-28 09:18:22 START sun397 16-shot seed 2 params=v,o
+2026-12-28 10:06:39 END   **** Final test accuracy: 75.90. ****
+2026-12-28 10:06:39 START sun397 16-shot seed 3 params=v,o
+2026-12-28 10:55:20 END   **** Final test accuracy: 76.14. ****
