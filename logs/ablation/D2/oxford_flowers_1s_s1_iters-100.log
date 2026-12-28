@@ -1,0 +1,362 @@
+/opt/sw/sci/2026.10/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.5.0) or chardet (7.7.0)/charset_normalizer (3.5.2) doesn't match a supported version!
+  warnings.warn(
+/opt/sw/sci/2026.10/lib/python3.11/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+Preparing dataset.
+Reading split from /home/jovyan/data/Flower102/split_zhou_OxfordFlowers.json
+Creating a 1-shot dataset
+Creating a 1-shot dataset
+
+Getting textual features as CLIP's classifier.
+
+Loading visual features and labels from val set.
+  0%|                                                                                                                                                                                                  | 0/1 [00:00<?, ?it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:01<00:00,  1.53s/it]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:01<00:00,  1.57s/it]
+
+Loading visual features and labels from test set.
+  0%|                                                                                                                                                                                                 | 0/10 [00:00<?, ?it/s] 10%|██████████████████▌                                                                                                                                                                      | 1/10 [00:05<00:46,  5.15s/it] 20%|█████████████████████████████████████                                                                                                                                                    | 2/10 [00:05<00:20,  2.54s/it] 30%|███████████████████████████████████████████████████████▌                                                                                                                                 | 3/10 [00:06<00:10,  1.48s/it] 40%|██████████████████████████████████████████████████████████████████████████                                                                                                               | 4/10 [00:06<00:05,  1.02it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████████▌                                                                                            | 5/10 [00:06<00:03,  1.42it/s] 60%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████                                                                          | 6/10 [00:06<00:02,  1.85it/s] 70%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                                       | 7/10 [00:06<00:01,  2.30it/s] 80%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████                                     | 8/10 [00:07<00:00,  2.72it/s] 90%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                  | 9/10 [00:07<00:00,  3.08it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 10/10 [00:07<00:00,  3.71it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 10/10 [00:07<00:00,  1.31it/s]
+/home/jovyan/CLIP-LoRA/lora.py:82: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler()
+
+**** Zero-shot CLIP's test accuracy: 67.40. ****
+
+Residual Attention Block 0: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 1: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 2: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 3: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 4: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 5: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 6: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 7: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 8: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 9: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 10: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 11: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=512, out_features=512, bias=True)
+  )
+  (ln_1): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=512, out_features=2048, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=2048, out_features=512, bias=True)
+  )
+  (ln_2): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 0: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 1: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 2: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 3: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 4: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 5: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 6: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 7: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 8: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 9: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 10: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+Residual Attention Block 11: ResidualAttentionBlock(
+  (attn): MultiheadAttention(
+    (out_proj): NonDynamicallyQuantizableLinear(in_features=768, out_features=768, bias=True)
+  )
+  (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+  (mlp): Sequential(
+    (c_fc): Linear(in_features=768, out_features=3072, bias=True)
+    (gelu): QuickGELU()
+    (c_proj): Linear(in_features=3072, out_features=768, bias=True)
+  )
+  (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)
+)
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s]/home/jovyan/CLIP-LoRA/lora.py:122: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+ 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:02,  1.07it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:01<00:00,  2.06it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:01<00:00,  2.65it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.60it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  2.50it/s]
+LR: 0.000199, Acc: 51.9608, Loss: 2.2571
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.71it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.95it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.84it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.98it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.56it/s]
+LR: 0.000197, Acc: 51.9608, Loss: 2.3347
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.71it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.93it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.78it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.88it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.55it/s]
+LR: 0.000193, Acc: 50.9804, Loss: 2.2368
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:02,  1.22it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.31it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:01<00:00,  3.21it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.30it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  2.94it/s]
+LR: 0.000188, Acc: 50.9804, Loss: 2.2589
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.52it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.72it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.62it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.73it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.36it/s]
+LR: 0.000181, Acc: 54.9020, Loss: 2.0996
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.75it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  3.00it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.87it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.96it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.54it/s]
+LR: 0.000173, Acc: 53.9216, Loss: 2.1050
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.75it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.98it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.85it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.97it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.51it/s]
+LR: 0.000164, Acc: 50.9804, Loss: 2.2434
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.72it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.94it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.81it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.93it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.59it/s]
+LR: 0.000154, Acc: 55.8824, Loss: 2.0288
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.74it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.97it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.84it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.93it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.51it/s]
+LR: 0.000143, Acc: 61.7647, Loss: 1.9382
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.73it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.96it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.83it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.94it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.64it/s]
+LR: 0.000131, Acc: 57.8431, Loss: 1.9519
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.59it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.78it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.66it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.70it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.38it/s]
+LR: 0.000119, Acc: 59.8039, Loss: 1.8529
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.73it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.96it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.82it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.91it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.48it/s]
+LR: 0.000107, Acc: 53.9216, Loss: 1.8768
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.67it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.88it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.73it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.76it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.46it/s]
+LR: 0.000094, Acc: 57.8431, Loss: 1.5867
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.64it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.85it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.74it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.85it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.38it/s]
+LR: 0.000082, Acc: 57.8431, Loss: 1.8369
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.65it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.88it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.78it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.88it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.62it/s]
+LR: 0.000070, Acc: 61.7647, Loss: 1.6038
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.73it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.96it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.85it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.93it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.58it/s]
+LR: 0.000058, Acc: 64.7059, Loss: 1.5075
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.71it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.94it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.83it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.89it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.49it/s]
+LR: 0.000047, Acc: 59.8039, Loss: 1.6543
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.72it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.94it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.84it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.93it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.58it/s]
+LR: 0.000037, Acc: 66.6667, Loss: 1.5816
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.72it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.95it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.84it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.87it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.55it/s]
+LR: 0.000028, Acc: 62.7451, Loss: 1.5584
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.60it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.81it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.69it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.75it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.42it/s]
+LR: 0.000020, Acc: 64.7059, Loss: 1.4526
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.63it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.85it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.75it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.82it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.45it/s]
+LR: 0.000013, Acc: 66.6667, Loss: 1.5771
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.74it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.99it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.87it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.95it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.59it/s]
+LR: 0.000008, Acc: 59.8039, Loss: 1.5720
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.59it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.79it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.69it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.81it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.39it/s]
+LR: 0.000004, Acc: 59.8039, Loss: 1.8507
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.58it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.78it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.68it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  4.80it/s]100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:01<00:00,  3.42it/s]
+LR: 0.000002, Acc: 65.6863, Loss: 1.5587
+  0%|                                                                                                                                                                                                  | 0/4 [00:00<?, ?it/s] 25%|██████████████████████████████████████████████▌                                                                                                                                           | 1/4 [00:00<00:01,  1.61it/s] 50%|█████████████████████████████████████████████████████████████████████████████████████████████                                                                                             | 2/4 [00:00<00:00,  2.82it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:00<00:00,  3.72it/s] 75%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                              | 3/4 [00:01<00:00,  2.60it/s]
+**** Final test accuracy: 72.68. ****
+

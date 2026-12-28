@@ -1,0 +1,61 @@
+nohup: ignoring input
+2026-12-28 11:06:04 START eurosat 1-shot seed 1 iters-100
+2026-12-28 11:07:33 END   **** Final test accuracy: 69.67. ****
+2026-12-28 11:07:33 START eurosat 1-shot seed 2 iters-100
+2026-12-28 11:08:59 END   **** Final test accuracy: 73.43. ****
+2026-12-28 11:08:59 START eurosat 1-shot seed 3 iters-100
+2026-12-28 11:10:31 END   **** Final test accuracy: 68.52. ****
+2026-12-28 11:10:31 START dtd 1-shot seed 1 iters-100
+2026-12-28 11:11:42 END   **** Final test accuracy: 52.36. ****
+2026-12-28 11:11:42 START dtd 1-shot seed 2 iters-100
+2026-12-28 11:12:52 END   **** Final test accuracy: 51.83. ****
+2026-12-28 11:12:52 START dtd 1-shot seed 3 iters-100
+2026-12-28 11:14:01 END   **** Final test accuracy: 51.95. ****
+2026-12-28 11:14:01 START caltech101 1-shot seed 1 iters-100
+2026-12-28 11:15:06 END   **** Final test accuracy: 93.87. ****
+2026-12-28 11:15:06 START caltech101 1-shot seed 2 iters-100
+2026-12-28 11:16:07 END   **** Final test accuracy: 93.83. ****
+2026-12-28 11:16:07 START caltech101 1-shot seed 3 iters-100
+2026-12-28 11:17:06 END   **** Final test accuracy: 94.08. ****
+2026-12-28 11:17:06 START ucf101 1-shot seed 1 iters-100
+2026-12-28 11:18:12 END   **** Final test accuracy: 70.00. ****
+2026-12-28 11:18:12 START ucf101 1-shot seed 2 iters-100
+2026-12-28 11:19:13 END   **** Final test accuracy: 70.63. ****
+2026-12-28 11:19:13 START ucf101 1-shot seed 3 iters-100
+2026-12-28 11:20:17 END   **** Final test accuracy: 70.24. ****
+2026-12-28 11:20:17 START oxford_flowers 1-shot seed 1 iters-100
+2026-12-28 11:21:20 END   **** Final test accuracy: 72.68. ****
+2026-12-28 11:21:20 START oxford_flowers 1-shot seed 2 iters-100
+2026-12-28 11:22:20 END   **** Final test accuracy: 73.20. ****
+2026-12-28 11:22:20 START oxford_flowers 1-shot seed 3 iters-100
+2026-12-28 11:23:23 END   **** Final test accuracy: 72.15. ****
+2026-12-28 11:23:23 START oxford_pets 1-shot seed 1 iters-100
+2026-12-28 11:24:41 END   **** Final test accuracy: 92.34. ****
+2026-12-28 11:24:41 START oxford_pets 1-shot seed 2 iters-100
+2026-12-28 11:25:51 END   **** Final test accuracy: 92.15. ****
+2026-12-28 11:25:51 START oxford_pets 1-shot seed 3 iters-100
+2026-12-28 11:27:03 END   **** Final test accuracy: 91.20. ****
+2026-12-28 11:27:03 START fgvc 1-shot seed 1 iters-100
+2026-12-28 11:28:22 END   **** Final test accuracy: 27.18. ****
+2026-12-28 11:28:22 START fgvc 1-shot seed 2 iters-100
+2026-12-28 11:29:39 END   **** Final test accuracy: 27.57. ****
+2026-12-28 11:29:39 START fgvc 1-shot seed 3 iters-100
+2026-12-28 11:30:54 END   **** Final test accuracy: 27.27. ****
+2026-12-28 11:30:54 START stanford_cars 1-shot seed 1 iters-100
+2026-12-28 11:32:26 END   **** Final test accuracy: 66.94. ****
+2026-12-28 11:32:26 START stanford_cars 1-shot seed 2 iters-100
+2026-12-28 11:33:53 END   **** Final test accuracy: 67.27. ****
+2026-12-28 11:33:53 START stanford_cars 1-shot seed 3 iters-100
+2026-12-28 11:35:14 END   **** Final test accuracy: 67.01. ****
+2026-12-28 11:35:14 START food101 1-shot seed 1 iters-100
+2026-12-28 11:37:40 END   **** Final test accuracy: 86.30. ****
+2026-12-28 11:37:40 START food101 1-shot seed 2 iters-100
+2026-12-28 11:40:01 END   **** Final test accuracy: 86.54. ****
+2026-12-28 11:40:01 START food101 1-shot seed 3 iters-100
+2026-12-28 11:42:29 END   **** Final test accuracy: 85.97. ****
+2026-12-28 11:42:29 START sun397 1-shot seed 1 iters-100
+2026-12-28 11:46:04 END   **** Final test accuracy: 67.29. ****
+2026-12-28 11:46:04 START sun397 1-shot seed 2 iters-100
+2026-12-28 11:49:39 END   **** Final test accuracy: 67.57. ****
+2026-12-28 11:49:39 START sun397 1-shot seed 3 iters-100
+2026-12-28 11:53:10 END   **** Final test accuracy: 67.28. ****
