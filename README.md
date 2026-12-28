@@ -198,27 +198,32 @@ Script: `scripts/run_ablation_D.sh`, logs: `logs/ablation/D/`.
 
 Script: `scripts/run_ablation_D2.sh`, logs: `logs/ablation/D2/`.
 
-#### C. LoRA on value + output instead of query + key + value (4-shot, 3 seeds)
+#### C. LoRA on value + output instead of query + key + value (1 / 4 / 16 shots, 3 seeds)
 
-The paper's ablation (Sec. 6, Fig. 3; ImageNet, StanfordCars, EuroSAT) recommends adapting the value and output matrices, but the main results (Table 2) use query, key and value. We ran W_v + W_o (`--params v o`, everything else unchanged: r=2, all layers, both encoders) on all 10 datasets and compare with our own q,k,v reproduction runs (same code, GPU and seeds).
+The paper's ablation (Sec. 6, Fig. 3; ImageNet, StanfordCars, EuroSAT, 4-shot) recommends adapting the value and output matrices, but the main results (Table 2) use query, key and value. We ran W_v + W_o (`--params v o`, everything else unchanged: r=2, all layers, both encoders) on all 10 datasets and compare with our own q,k,v reproduction runs (same code, GPU and seeds).
 
-| Dataset | q, k, v (ours) | v, o | Δ |
-|---|---|---|---|
-| EuroSAT | 85.11 ± 1.83 | 83.79 ± 1.54 | −1.32 |
-| DTD | 63.60 ± 0.41 | 63.65 ± 0.57 | +0.06 |
-| Caltech101 | 94.97 ± 0.18 | 94.93 ± 0.35 | −0.04 |
-| UCF101 | 81.22 ± 1.58 | 80.28 ± 0.80 | −0.94 |
-| Flowers102 | 93.52 ± 0.58 | 93.83 ± 0.51 | +0.31 |
-| OxfordPets | 90.57 ± 0.17 | 90.56 ± 0.30 | −0.01 |
-| FGVC Aircraft | 37.89 ± 1.94 | 37.03 ± 0.82 | −0.86 |
-| StanfordCars | 77.13 ± 0.23 | 76.80 ± 0.53 | −0.32 |
-| Food101 | 82.88 ± 0.39 | 82.23 ± 0.48 | −0.65 |
-| SUN397 | 72.79 ± 0.32 | 72.18 ± 0.29 | −0.61 |
-| **Average** | **77.97** | **77.53** | **−0.44** |
+| Dataset | 1-shot qkv | 1-shot vo | Δ | 4-shot qkv | 4-shot vo | Δ | 16-shot qkv | 16-shot vo | Δ |
+|---|---|---|---|---|---|---|---|---|---|
+| EuroSAT | 71.18 | 69.22 | −1.96 | 85.11 | 83.79 | −1.32 | 92.51 | 92.13 | −0.38 |
+| DTD | 54.10 | 53.45 | −0.65 | 63.60 | 63.65 | +0.06 | 71.75 | 72.04 | +0.29 |
+| Caltech101 | 93.87 | 93.62 | −0.25 | 94.97 | 94.93 | −0.04 | 96.10 | 96.32 | +0.22 |
+| UCF101 | 76.09 | 76.23 | +0.14 | 81.22 | 80.28 | −0.94 | 86.36 | 85.82 | −0.54 |
+| Flowers102 | 82.26 | 83.04 | +0.79 | 93.52 | 93.83 | +0.31 | 97.96 | 97.96 | +0.00 |
+| OxfordPets | 91.97 | 91.25 | −0.72 | 90.57 | 90.56 | −0.01 | 92.32 | 92.50 | +0.18 |
+| FGVC Aircraft | 30.25 | 29.56 | −0.69 | 37.89 | 37.03 | −0.86 | 55.03 | 54.37 | −0.66 |
+| StanfordCars | 69.81 | 69.59 | −0.22 | 77.13 | 76.80 | −0.32 | 86.33 | 86.21 | −0.12 |
+| Food101 | 84.70 | 84.30 | −0.40 | 82.88 | 82.23 | −0.65 | 84.24 | 84.19 | −0.05 |
+| SUN397 | 70.22 | 69.19 | −1.03 | 72.79 | 72.18 | −0.61 | 76.21 | 76.00 | −0.20 |
+| **Average** | **72.44** | **71.95** | **−0.50** | **77.97** | **77.53** | **−0.44** | **83.88** | **83.76** | **−0.13** |
 
-**Finding:** v,o is worse on 7 of 10 datasets and −0.44 on average, including EuroSAT and StanfordCars from the paper's own ablation. Most per-dataset differences are within the seed standard deviation, but the direction is consistent. The q,k,v configuration used for the paper's main results is therefore the better default on these datasets. Note that v,o has 2/3 of the LoRA parameters of q,k,v.
+Mean over 3 seeds; per-seed std is in the logs and in `scripts/parse_results.py` output.
 
-Script: `scripts/run_ablation_vo.sh`, logs: `logs/ablation/vo/`.
+**Findings:**
+- v,o is worse than q,k,v on average for every number of shots, including EuroSAT and StanfordCars from the paper's own ablation. The q,k,v configuration used for the paper's main results is the better default.
+- The gap shrinks with more data (−0.50 → −0.44 → −0.13): with 16 shots the choice of matrices is within seed noise. With very few examples, adapting query and key (i.e. where attention looks) seems to matter more.
+- Together with A: the paper's "v and o are the best matrices" holds when comparing *single* matrices, not for v,o versus q,k,v. Note that v,o has 2/3 of the LoRA parameters of q,k,v.
+
+Script: `scripts/run_ablation_vo.sh` (`SHOTS="1 4 16"`), logs: `logs/ablation/vo/`.
 
 ## Repository structure
 
