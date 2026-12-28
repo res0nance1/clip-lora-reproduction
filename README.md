@@ -173,30 +173,34 @@ The paper notes that CLIP-LoRA underperforms on Food101 and OxfordPets and attri
 
 Script: `scripts/run_ablation_D.sh`, logs: `logs/ablation/D/`.
 
-#### D2. Does the shorter schedule generalize? 100×K iterations on all 10 datasets (4 and 16 shots, 3 seeds)
+#### D2. Does the shorter schedule generalize? 100×K iterations on all 10 datasets (1 / 4 / 16 shots, 3 seeds)
 
-| Dataset | Zero-shot | 4-shot 500×K (ours) | 4-shot 100×K | Δ | 16-shot 500×K (ours) | 16-shot 100×K | Δ |
-|---|---|---|---|---|---|---|---|
-| EuroSAT | 42.22 | 85.11 ± 1.83 | 85.54 ± 2.35 | +0.43 | 92.51 ± 1.22 | 92.54 ± 1.22 | +0.03 |
-| DTD | 44.50 | 63.60 ± 0.41 | 64.05 ± 0.83 | +0.45 | 71.75 ± 0.74 | 72.77 ± 0.55 | +1.02 |
-| Caltech101 | 93.31 | 94.97 ± 0.18 | 95.16 ± 0.16 | +0.19 | 96.10 ± 0.25 | 96.11 ± 0.26 | +0.00 |
-| UCF101 | 65.19 | 81.22 ± 1.58 | 79.73 ± 0.45 | −1.49 | 86.36 ± 0.44 | 85.76 ± 0.34 | −0.60 |
-| Flowers102 | 67.40 | 93.52 ± 0.58 | 88.86 ± 1.02 | −4.66 | 97.96 ± 0.08 | 96.89 ± 0.16 | −1.07 |
-| OxfordPets | 88.23 | 90.57 ± 0.17 | 93.24 ± 0.65 | +2.67 | 92.32 ± 0.75 | 94.28 ± 0.05 | +1.95 |
-| FGVC Aircraft | 23.85 | 37.89 ± 1.94 | 35.06 ± 0.30 | −2.83 | 55.03 ± 0.29 | 48.10 ± 0.60 | −6.93 |
-| StanfordCars | 65.51 | 77.13 ± 0.23 | 72.11 ± 0.49 | −5.02 | 86.33 ± 0.00 | 80.75 ± 0.37 | −5.58 |
-| Food101 | 85.25 | 82.88 ± 0.39 | 86.34 ± 0.28 | +3.47 | 84.24 ± 0.23 | 86.93 ± 0.09 | +2.69 |
-| SUN397 | 62.61 | 72.79 ± 0.32 | 71.45 ± 0.13 | −1.34 | 76.21 ± 0.13 | 75.68 ± 0.13 | −0.53 |
-| **Average** | | **77.97** | **77.15** | **−0.81** | **83.88** | **82.98** | **−0.90** |
+Δ = 100×K minus our 500×K reproduction (paper default). Mean over 3 seeds.
+
+| Dataset | Zero-shot | 1-shot 500×K | 1-shot 100×K | Δ | 4-shot 500×K | 4-shot 100×K | Δ | 16-shot 500×K | 16-shot 100×K | Δ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EuroSAT | 42.22 | 71.18 | 70.54 | −0.64 | 85.11 | 85.54 | +0.43 | 92.51 | 92.54 | +0.03 |
+| DTD | 44.50 | 54.10 | 52.05 | −2.05 | 63.60 | 64.05 | +0.45 | 71.75 | 72.77 | +1.02 |
+| Caltech101 | 93.31 | 93.87 | 93.93 | +0.06 | 94.97 | 95.16 | +0.19 | 96.10 | 96.11 | +0.00 |
+| UCF101 | 65.19 | 76.09 | 70.29 | −5.80 | 81.22 | 79.73 | −1.49 | 86.36 | 85.76 | −0.60 |
+| Flowers102 | 67.40 | 82.26 | 72.68 | −9.58 | 93.52 | 88.86 | −4.66 | 97.96 | 96.89 | −1.07 |
+| OxfordPets | 88.23 | 91.97 | 91.90 | −0.07 | 90.57 | 93.24 | +2.67 | 92.32 | 94.28 | +1.95 |
+| FGVC Aircraft | 23.85 | 30.25 | 27.34 | −2.91 | 37.89 | 35.06 | −2.83 | 55.03 | 48.10 | −6.93 |
+| StanfordCars | 65.51 | 69.81 | 67.07 | −2.74 | 77.13 | 72.11 | −5.02 | 86.33 | 80.75 | −5.58 |
+| Food101 | 85.25 | 84.70 | 86.27 | +1.57 | 82.88 | 86.34 | +3.47 | 84.24 | 86.93 | +2.69 |
+| SUN397 | 62.61 | 70.22 | 67.38 | −2.84 | 72.79 | 71.45 | −1.34 | 76.21 | 75.68 | −0.53 |
+| **Average** | | **72.44** | **69.94** | **−2.50** | **77.97** | **77.15** | **−0.81** | **83.88** | **82.98** | **−0.90** |
 
 **Findings:**
-- The shorter schedule is **worse on average** (−0.8 / −0.9): the paper's fixed 500×K schedule is the better compromise across datasets.
-- The effect is strongly dataset-dependent (up to ±7 points): it helps where CLIP already knows the domain (Food101, OxfordPets), does not matter on EuroSAT, DTD, Caltech101, and hurts fine-grained datasets where LoRA has to learn a lot (StanfordCars, FGVC Aircraft, Flowers102).
-- A likely second factor: the number of iterations does not depend on the number of classes, so a short schedule still gives many passes over each image for EuroSAT (10 classes) but very few for StanfordCars (196 classes).
-- Lesson: the conclusion from extension D (3 datasets) did not generalize; only the evaluation on all 10 datasets revealed the trade-off. The paper's explanation for Food101/OxfordPets (missing regularization) is supported, but the fix is dataset-specific — fixed hyperparameters come at a cost on individual datasets.
+- The shorter schedule is **worse on average for every number of shots**; the paper's fixed 500×K schedule is the better compromise across datasets.
+- The loss is largest at 1 shot (−2.50), where 100×K means only 100 iterations: under-training dominates over over-fitting (e.g. Flowers102 drops to 72.7, much closer to zero-shot than to the default 1-shot result).
+- The effect is strongly dataset-dependent (up to ±10 points). Food101 is the only dataset where the short schedule helps for all shots (+1.6 / +3.5 / +2.7); OxfordPets gains at 4 and 16 shots. Both are domains that zero-shot CLIP already handles well. Fine-grained datasets where LoRA has to learn a lot (Flowers102, StanfordCars, FGVC Aircraft) lose the most.
+- A second factor: the number of iterations does not depend on the number of classes, so a short schedule still gives many passes over each image for EuroSAT (10 classes) but very few for StanfordCars (196 classes).
+- Side observation: on EuroSAT 1-shot the short schedule reduces the seed std from 7.35 to 2.57.
+- Lesson: the conclusion from extension D (3 datasets, 4-shot) did not generalize; only the evaluation on all 10 datasets and all shot settings revealed the trade-off. The paper's explanation for Food101/OxfordPets (missing regularization) is supported, but the fix is dataset-specific — fixed hyperparameters come at a cost on individual datasets.
 - Possible future work: define the schedule in epochs instead of iterations, or select the training length on the validation set.
 
-Script: `scripts/run_ablation_D2.sh`, logs: `logs/ablation/D2/`.
+Script: `scripts/run_ablation_D2.sh` (`SHOTS="1 4 16"`), logs: `logs/ablation/D2/`.
 
 #### C. LoRA on value + output instead of query + key + value (1 / 4 / 16 shots, 3 seeds)
 
