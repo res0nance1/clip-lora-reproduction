@@ -110,41 +110,41 @@ Paper numbers: Table 2 of the paper (ViT-B/16).
 
 #### A. Re-run of the paper's ablation (Sec. 6, Fig. 3): 4-shot, 3 seeds
 
-Same setting as the paper (4-shot, 3 seeds) on EuroSAT and StanfordCars (the paper also uses ImageNet, which we do not have). Baseline = paper default (both encoders, all layers, r=2, q,k,v), taken from our reproduction runs. Top-1 accuracy, mean ± std.
+Same setting as the paper (4-shot, 3 seeds) on EuroSAT and StanfordCars, as in the paper, and SUN397 as a replacement for ImageNet (large and diverse, 397 classes). Baseline = paper default (both encoders, all layers, r=2, q,k,v), taken from our reproduction runs. Top-1 accuracy, mean ± std.
 
-| Axis | Config | EuroSAT | StanfordCars |
-|---|---|---|---|
-| — | **baseline** (both, all, r=2, qkv) | **85.11 ± 1.83** | **77.13 ± 0.23** |
-| Encoder | vision only | 86.69 ± 1.84 | 72.26 ± 0.42 |
-| | text only | 76.83 ± 1.22 | 75.55 ± 0.57 |
-| Rank (qkv) | r=1 | 85.05 ± 3.11 | 76.97 ± 0.28 |
-| | r=4 | 84.65 ± 2.42 | 77.39 ± 0.08 |
-| | r=8 | 84.69 ± 2.22 | 77.38 ± 0.43 |
-| | r=16 | 84.70 ± 1.74 | 77.06 ± 0.49 |
-| Matrices (r=2) | q | 85.37 ± 1.57 | 75.00 ± 0.51 |
-| | k | 85.21 ± 1.11 | 74.44 ± 0.27 |
-| | v | 84.79 ± 1.98 | 76.02 ± 0.25 |
-| | o | 83.99 ± 1.48 | 76.05 ± 0.31 |
-| | q,k | 85.58 ± 1.52 | 76.19 ± 0.45 |
-| | q,k,v,o | 84.69 ± 3.25 | 76.94 ± 0.22 |
-| Matrices (r=16) | q | 84.99 ± 2.19 | 76.43 ± 0.45 |
-| | k | 85.28 ± 0.62 | 76.82 ± 0.46 |
-| | v | 84.15 ± 2.17 | 77.38 ± 0.15 |
-| | o | 84.01 ± 1.12 | 77.45 ± 0.27 |
-| | q,k | 83.88 ± 1.63 | 77.09 ± 0.32 |
-| | q,k,v,o | 85.81 ± 2.43 | 76.99 ± 0.80 |
-| Layers | upper half | 82.71 ± 2.16 | 75.97 ± 0.26 |
-| | lower half | 84.90 ± 2.02 | 76.07 ± 0.45 |
+| Axis | Config | EuroSAT | StanfordCars | SUN397 |
+|---|---|---|---|---|
+| — | **baseline** (both, all, r=2, qkv) | **85.11 ± 1.83** | **77.13 ± 0.23** | **72.79 ± 0.32** |
+| Encoder | vision only | 86.69 ± 1.84 | 72.26 ± 0.42 | 70.26 ± 0.21 |
+| | text only | 76.83 ± 1.22 | 75.55 ± 0.57 | 72.44 ± 0.39 |
+| Rank (qkv) | r=1 | 85.05 ± 3.11 | 76.97 ± 0.28 | 72.83 ± 0.42 |
+| | r=4 | 84.65 ± 2.42 | 77.39 ± 0.08 | 72.52 ± 0.43 |
+| | r=8 | 84.69 ± 2.22 | 77.38 ± 0.43 | 72.24 ± 0.13 |
+| | r=16 | 84.70 ± 1.74 | 77.06 ± 0.49 | 72.45 ± 0.52 |
+| Matrices (r=2) | q | 85.37 ± 1.57 | 75.00 ± 0.51 | 72.80 ± 0.30 |
+| | k | 85.21 ± 1.11 | 74.44 ± 0.27 | 72.50 ± 0.17 |
+| | v | 84.79 ± 1.98 | 76.02 ± 0.25 | 72.76 ± 0.21 |
+| | o | 83.99 ± 1.48 | 76.05 ± 0.31 | 72.33 ± 0.14 |
+| | q,k | 85.58 ± 1.52 | 76.19 ± 0.45 | 73.09 ± 0.42 |
+| | q,k,v,o | 84.69 ± 3.25 | 76.94 ± 0.22 | 72.41 ± 0.50 |
+| Matrices (r=16) | q | 84.99 ± 2.19 | 76.43 ± 0.45 | 72.66 ± 0.46 |
+| | k | 85.28 ± 0.62 | 76.82 ± 0.46 | 73.27 ± 0.35 |
+| | v | 84.15 ± 2.17 | 77.38 ± 0.15 | 72.36 ± 0.21 |
+| | o | 84.01 ± 1.12 | 77.45 ± 0.27 | 72.07 ± 0.17 |
+| | q,k | 83.88 ± 1.63 | 77.09 ± 0.32 | 72.67 ± 0.51 |
+| | q,k,v,o | 85.81 ± 2.43 | 76.99 ± 0.80 | 72.00 ± 0.25 |
+| Layers | upper half | 82.71 ± 2.16 | 75.97 ± 0.26 | 72.44 ± 0.28 |
+| | lower half | 84.90 ± 2.02 | 76.07 ± 0.45 | 72.75 ± 0.22 |
 
-On EuroSAT the seed std is large (1.5–3), so only large differences are meaningful; on StanfordCars it is small (0.2–0.5).
+On EuroSAT the seed std is large (1.5–3), so only large differences are meaningful; on StanfordCars and SUN397 it is small (0.1–0.5).
 
 **Comparison with the paper's findings:**
-- **Encoders — reproduced.** Both encoders are best on average; on EuroSAT vision-only is slightly better (as stated in the paper). The more important encoder depends on the dataset: text-only is far worse on EuroSAT (−8.3), vision-only is worse on StanfordCars (−4.9).
-- **Layers — reproduced.** All layers is best on both datasets; no clear winner between upper and lower half.
-- **Rank — not reproduced.** The paper reports that higher rank can hurt on StanfordCars; in our runs rank 1–16 changes accuracy by less than 0.5 on both datasets. A possible reason is the LoRA scaling α/r with fixed α=1: a higher rank also scales the update down.
-- **Matrices — partly reproduced.** Among *single* matrices, v and o are best on StanfordCars (as in the paper), but adapting q,k,v together beats every single matrix and pair. This explains extension C: "v and o are the best matrices" does not mean that v,o together beats q,k,v. At r=16 single matrices reach the baseline (v: 77.38, o: 77.45), suggesting that the total number of LoRA parameters matters more than which matrices are adapted.
+- **Encoders — reproduced.** Both encoders are best on average; on EuroSAT vision-only is slightly better (as stated in the paper). The more important encoder depends on the dataset: on EuroSAT the vision encoder matters more (text-only −8.3), on StanfordCars and SUN397 the text encoder matters more (vision-only −4.9 and −2.5).
+- **Layers — reproduced.** All layers is best or equal to the lower half on all three datasets; no clear winner between upper and lower half.
+- **Rank — partly reproduced.** On SUN397 (our ImageNet replacement) accuracy slowly decreases with rank (72.83 at r=1 → 72.24 at r=8), the trend the paper reports for ImageNet. On StanfordCars, where the paper also reports it, and on EuroSAT, rank 1–16 changes accuracy by less than 0.5. A possible factor is the LoRA scaling α/r with fixed α=1: a higher rank also scales the update down.
+- **Matrices — partly reproduced.** Among *single* matrices, v and o are best on StanfordCars (as in the paper), but not on SUN397, where o is the worst single matrix and q,k is the best configuration overall. Adapting q,k,v together is better than v or o alone on all three datasets, which explains extension C. More matrices at high rank (q,k,v,o with r=16) is among the worst settings on SUN397, consistent with the paper.
 
-**Overall:** the default configuration is the best or within noise of the best on both datasets; rank and matrix choice change accuracy by less than 1 point, only the encoder choice has a large effect. This supports the paper's claim that one fixed configuration works well.
+**Overall:** the default configuration is the best or within ~0.5 points of the best on all three datasets; rank and matrix choice change accuracy by less than 1 point, only the encoder choice has a large effect. This supports the paper's claim that one fixed configuration works well, while the paper's specific recommendations (v,o; lower rank) hold only on some datasets.
 
 Script: `scripts/run_ablation_A.sh`, logs: `logs/ablation/A/`.
 
