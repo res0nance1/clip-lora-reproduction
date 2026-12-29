@@ -1,0 +1,121 @@
+nohup: ignoring input
+2026-12-28 12:00:20 START sun397 4-shot seed 1 enc-vision (--encoder vision)
+2026-12-28 12:07:02 END   **** Final test accuracy: 70.02. ****
+2026-12-28 12:07:02 START sun397 4-shot seed 2 enc-vision (--encoder vision)
+2026-12-28 12:13:51 END   **** Final test accuracy: 70.41. ****
+2026-12-28 12:13:51 START sun397 4-shot seed 3 enc-vision (--encoder vision)
+2026-12-28 12:20:37 END   **** Final test accuracy: 70.34. ****
+2026-12-28 12:20:37 START sun397 4-shot seed 1 enc-text (--encoder text)
+2026-12-28 12:34:20 END   **** Final test accuracy: 72.16. ****
+2026-12-28 12:34:20 START sun397 4-shot seed 2 enc-text (--encoder text)
+2026-12-28 12:48:02 END   **** Final test accuracy: 72.27. ****
+2026-12-28 12:48:02 START sun397 4-shot seed 3 enc-text (--encoder text)
+2026-12-28 13:01:41 END   **** Final test accuracy: 72.89. ****
+2026-12-28 13:01:41 START sun397 4-shot seed 1 r1 (--r 1)
+2026-12-28 13:17:21 END   **** Final test accuracy: 72.36. ****
+2026-12-28 13:17:21 START sun397 4-shot seed 2 r1 (--r 1)
+2026-12-28 13:33:02 END   **** Final test accuracy: 73.18. ****
+2026-12-28 13:33:02 START sun397 4-shot seed 3 r1 (--r 1)
+2026-12-28 13:48:44 END   **** Final test accuracy: 72.96. ****
+2026-12-28 13:48:44 START sun397 4-shot seed 1 r4 (--r 4)
+2026-12-28 14:04:34 END   **** Final test accuracy: 72.04. ****
+2026-12-28 14:04:34 START sun397 4-shot seed 2 r4 (--r 4)
+2026-12-28 14:20:09 END   **** Final test accuracy: 72.64. ****
+2026-12-28 14:20:09 START sun397 4-shot seed 3 r4 (--r 4)
+2026-12-28 14:35:49 END   **** Final test accuracy: 72.87. ****
+2026-12-28 14:35:49 START sun397 4-shot seed 1 r8 (--r 8)
+2026-12-28 14:51:31 END   **** Final test accuracy: 72.09. ****
+2026-12-28 14:51:31 START sun397 4-shot seed 2 r8 (--r 8)
+2026-12-28 15:07:10 END   **** Final test accuracy: 72.28. ****
+2026-12-28 15:07:10 START sun397 4-shot seed 3 r8 (--r 8)
+2026-12-28 15:22:43 END   **** Final test accuracy: 72.35. ****
+2026-12-28 15:22:43 START sun397 4-shot seed 1 r16 (--r 16)
+2026-12-28 15:38:12 END   **** Final test accuracy: 71.70. ****
+2026-12-28 15:38:12 START sun397 4-shot seed 2 r16 (--r 16)
+2026-12-28 15:53:43 END   **** Final test accuracy: 72.42. ****
+2026-12-28 15:53:43 START sun397 4-shot seed 3 r16 (--r 16)
+2026-12-28 16:09:11 END   **** Final test accuracy: 72.20. ****
+2026-12-28 16:09:11 START sun397 4-shot seed 1 m-q_r2 (--params q)
+2026-12-28 16:23:01 END   **** Final test accuracy: 72.48. ****
+2026-12-28 16:23:01 START sun397 4-shot seed 2 m-q_r2 (--params q)
+2026-12-28 16:36:53 END   **** Final test accuracy: 73.08. ****
+2026-12-28 16:36:53 START sun397 4-shot seed 3 m-q_r2 (--params q)
+2026-12-28 16:50:50 END   **** Final test accuracy: 72.85. ****
+2026-12-28 16:50:50 START sun397 4-shot seed 1 m-k_r2 (--params k)
+2026-12-28 17:04:40 END   **** Final test accuracy: 72.31. ****
+2026-12-28 17:04:40 START sun397 4-shot seed 2 m-k_r2 (--params k)
+2026-12-28 17:18:29 END   **** Final test accuracy: 72.63. ****
+2026-12-28 17:18:29 START sun397 4-shot seed 3 m-k_r2 (--params k)
+2026-12-28 17:32:19 END   **** Final test accuracy: 72.56. ****
+2026-12-28 17:32:19 START sun397 4-shot seed 1 m-v_r2 (--params v)
+2026-12-28 17:46:09 END   **** Final test accuracy: 72.56. ****
+2026-12-28 17:46:09 START sun397 4-shot seed 2 m-v_r2 (--params v)
+2026-12-28 18:00:02 END   **** Final test accuracy: 72.98. ****
+2026-12-28 18:00:02 START sun397 4-shot seed 3 m-v_r2 (--params v)
+2026-12-28 18:13:52 END   **** Final test accuracy: 72.75. ****
+2026-12-28 18:13:52 START sun397 4-shot seed 1 m-o_r2 (--params o)
+2026-12-28 18:27:45 END   **** Final test accuracy: 72.49. ****
+2026-12-28 18:27:45 START sun397 4-shot seed 2 m-o_r2 (--params o)
+2026-12-28 18:41:24 END   **** Final test accuracy: 72.25. ****
+2026-12-28 18:41:24 START sun397 4-shot seed 3 m-o_r2 (--params o)
+2026-12-28 18:55:06 END   **** Final test accuracy: 72.24. ****
+2026-12-28 18:55:06 START sun397 4-shot seed 1 m-qk_r2 (--params q k)
+2026-12-28 19:09:46 END   **** Final test accuracy: 72.76. ****
+2026-12-28 19:09:46 START sun397 4-shot seed 2 m-qk_r2 (--params q k)
+2026-12-28 19:24:23 END   **** Final test accuracy: 73.56. ****
+2026-12-28 19:24:23 START sun397 4-shot seed 3 m-qk_r2 (--params q k)
+2026-12-28 19:39:05 END   **** Final test accuracy: 72.95. ****
+2026-12-28 19:39:05 START sun397 4-shot seed 1 m-qkvo_r2 (--params q k v o)
+2026-12-28 19:55:26 END   **** Final test accuracy: 71.85. ****
+2026-12-28 19:55:26 START sun397 4-shot seed 2 m-qkvo_r2 (--params q k v o)
+2026-12-28 20:11:41 END   **** Final test accuracy: 72.79. ****
+2026-12-28 20:11:41 START sun397 4-shot seed 3 m-qkvo_r2 (--params q k v o)
+2026-12-28 20:27:53 END   **** Final test accuracy: 72.59. ****
+2026-12-28 20:27:53 START sun397 4-shot seed 1 pos-half-up (--position half-up)
+2026-12-28 20:39:32 END   **** Final test accuracy: 72.45. ****
+2026-12-28 20:39:32 START sun397 4-shot seed 2 pos-half-up (--position half-up)
+2026-12-28 20:51:13 END   **** Final test accuracy: 72.71. ****
+2026-12-28 20:51:13 START sun397 4-shot seed 3 pos-half-up (--position half-up)
+2026-12-28 21:02:48 END   **** Final test accuracy: 72.16. ****
+2026-12-28 21:02:48 START sun397 4-shot seed 1 pos-half-bottom (--position half-bottom)
+2026-12-28 21:17:41 END   **** Final test accuracy: 72.60. ****
+2026-12-28 21:17:41 START sun397 4-shot seed 2 pos-half-bottom (--position half-bottom)
+2026-12-28 21:32:50 END   **** Final test accuracy: 72.64. ****
+2026-12-28 21:32:50 START sun397 4-shot seed 3 pos-half-bottom (--position half-bottom)
+2026-12-28 21:47:59 END   **** Final test accuracy: 73.00. ****
+2026-12-28 21:47:59 START sun397 4-shot seed 1 m-q_r16 (--params q --r 16)
+2026-12-28 22:02:05 END   **** Final test accuracy: 72.13. ****
+2026-12-28 22:02:05 START sun397 4-shot seed 2 m-q_r16 (--params q --r 16)
+2026-12-28 22:16:11 END   **** Final test accuracy: 72.91. ****
+2026-12-28 22:16:11 START sun397 4-shot seed 3 m-q_r16 (--params q --r 16)
+2026-12-28 22:30:25 END   **** Final test accuracy: 72.95. ****
+2026-12-28 22:30:25 START sun397 4-shot seed 1 m-k_r16 (--params k --r 16)
+2026-12-28 22:44:42 END   **** Final test accuracy: 72.88. ****
+2026-12-28 22:44:42 START sun397 4-shot seed 2 m-k_r16 (--params k --r 16)
+2026-12-28 22:59:07 END   **** Final test accuracy: 73.57. ****
+2026-12-28 22:59:07 START sun397 4-shot seed 3 m-k_r16 (--params k --r 16)
+2026-12-28 23:13:40 END   **** Final test accuracy: 73.36. ****
+2026-12-28 23:13:40 START sun397 4-shot seed 1 m-v_r16 (--params v --r 16)
+2026-12-28 23:28:00 END   **** Final test accuracy: 72.12. ****
+2026-12-28 23:28:00 START sun397 4-shot seed 2 m-v_r16 (--params v --r 16)
+2026-12-28 23:42:09 END   **** Final test accuracy: 72.45. ****
+2026-12-28 23:42:09 START sun397 4-shot seed 3 m-v_r16 (--params v --r 16)
+2026-12-28 23:56:35 END   **** Final test accuracy: 72.52. ****
+2026-12-28 23:56:35 START sun397 4-shot seed 1 m-o_r16 (--params o --r 16)
+2026-12-29 00:10:57 END   **** Final test accuracy: 72.03. ****
+2026-12-29 00:10:57 START sun397 4-shot seed 2 m-o_r16 (--params o --r 16)
+2026-12-29 00:25:06 END   **** Final test accuracy: 72.26. ****
+2026-12-29 00:25:06 START sun397 4-shot seed 3 m-o_r16 (--params o --r 16)
+2026-12-29 00:39:04 END   **** Final test accuracy: 71.93. ****
+2026-12-29 00:39:04 START sun397 4-shot seed 1 m-qk_r16 (--params q k --r 16)
+2026-12-29 00:54:02 END   **** Final test accuracy: 72.13. ****
+2026-12-29 00:54:02 START sun397 4-shot seed 2 m-qk_r16 (--params q k --r 16)
+2026-12-29 01:08:53 END   **** Final test accuracy: 73.15. ****
+2026-12-29 01:08:53 START sun397 4-shot seed 3 m-qk_r16 (--params q k --r 16)
+2026-12-29 01:23:57 END   **** Final test accuracy: 72.74. ****
+2026-12-29 01:23:57 START sun397 4-shot seed 1 m-qkvo_r16 (--params q k v o --r 16)
+2026-12-29 01:40:36 END   **** Final test accuracy: 71.76. ****
+2026-12-29 01:40:36 START sun397 4-shot seed 2 m-qkvo_r16 (--params q k v o --r 16)
+2026-12-29 01:57:27 END   **** Final test accuracy: 71.98. ****
+2026-12-29 01:57:27 START sun397 4-shot seed 3 m-qkvo_r16 (--params q k v o --r 16)
+2026-12-29 02:14:29 END   **** Final test accuracy: 72.25. ****
