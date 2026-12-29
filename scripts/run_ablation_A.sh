@@ -7,7 +7,8 @@ cd ~/CLIP-LoRA
 OUT=logs/ablation/A
 mkdir -p $OUT
 DATASETS="${DATASETS:-eurosat stanford_cars}"
-K=4
+K="${K:-4}"
+ONLY="${ONLY:-}"   # optional: space-separated list of config tags to run
 CONFIGS=(
   "enc-vision|--encoder vision"
   "enc-text|--encoder text"
@@ -32,6 +33,7 @@ CONFIGS=(
 )
 for c in "${CONFIGS[@]}"; do
  TAG="${c%%|*}"; ARGS="${c#*|}"
+ if [ -n "$ONLY" ] && [[ " $ONLY " != *" $TAG "* ]]; then continue; fi
  for d in $DATASETS; do
   for s in 1 2 3; do
    LOG=$OUT/${d}_${K}s_s${s}_${TAG}.log
