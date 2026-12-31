@@ -1,0 +1,468 @@
+nohup: ignoring input
+2026-12-29 07:55:25 START eurosat 1-shot seed 1 enc-vision (--encoder vision)
+2026-12-29 07:59:15 END   **** Final test accuracy: 70.69. ****
+2026-12-29 07:59:15 START eurosat 1-shot seed 2 enc-vision (--encoder vision)
+2026-12-29 08:03:20 END   **** Final test accuracy: 75.36. ****
+2026-12-29 08:03:20 START eurosat 1-shot seed 3 enc-vision (--encoder vision)
+2026-12-29 08:06:56 END   **** Final test accuracy: 68.99. ****
+2026-12-29 08:06:56 START stanford_cars 1-shot seed 1 enc-vision (--encoder vision)
+2026-12-29 08:09:18 END   **** Final test accuracy: 67.58. ****
+2026-12-29 08:09:18 START stanford_cars 1-shot seed 2 enc-vision (--encoder vision)
+2026-12-29 08:11:32 END   **** Final test accuracy: 67.47. ****
+2026-12-29 08:11:32 START stanford_cars 1-shot seed 3 enc-vision (--encoder vision)
+2026-12-29 08:13:42 END   **** Final test accuracy: 67.45. ****
+2026-12-29 08:13:42 START sun397 1-shot seed 1 enc-vision (--encoder vision)
+2026-12-29 08:17:45 END   **** Final test accuracy: 68.06. ****
+2026-12-29 08:17:45 START sun397 1-shot seed 2 enc-vision (--encoder vision)
+2026-12-29 08:21:47 END   **** Final test accuracy: 67.68. ****
+2026-12-29 08:21:47 START sun397 1-shot seed 3 enc-vision (--encoder vision)
+2026-12-29 08:25:53 END   **** Final test accuracy: 67.85. ****
+2026-12-29 08:25:53 START eurosat 1-shot seed 1 enc-text (--encoder text)
+2026-12-29 08:30:21 END   **** Final test accuracy: 54.32. ****
+2026-12-29 08:30:21 START eurosat 1-shot seed 2 enc-text (--encoder text)
+2026-12-29 08:34:53 END   **** Final test accuracy: 64.93. ****
+2026-12-29 08:34:53 START eurosat 1-shot seed 3 enc-text (--encoder text)
+2026-12-29 08:39:05 END   **** Final test accuracy: 46.74. ****
+2026-12-29 08:39:05 START stanford_cars 1-shot seed 1 enc-text (--encoder text)
+2026-12-29 08:42:08 END   **** Final test accuracy: 69.25. ****
+2026-12-29 08:42:08 START stanford_cars 1-shot seed 2 enc-text (--encoder text)
+2026-12-29 08:45:13 END   **** Final test accuracy: 70.09. ****
+2026-12-29 08:45:13 START stanford_cars 1-shot seed 3 enc-text (--encoder text)
+2026-12-29 08:48:09 END   **** Final test accuracy: 69.23. ****
+2026-12-29 08:48:09 START sun397 1-shot seed 1 enc-text (--encoder text)
+2026-12-29 08:53:56 END   **** Final test accuracy: 70.07. ****
+2026-12-29 08:53:56 START sun397 1-shot seed 2 enc-text (--encoder text)
+2026-12-29 08:59:43 END   **** Final test accuracy: 70.42. ****
+2026-12-29 08:59:43 START sun397 1-shot seed 3 enc-text (--encoder text)
+2026-12-29 09:05:28 END   **** Final test accuracy: 70.04. ****
+2026-12-29 09:05:28 START eurosat 1-shot seed 1 r1 (--r 1)
+2026-12-29 09:09:44 END   **** Final test accuracy: 69.25. ****
+2026-12-29 09:09:44 START eurosat 1-shot seed 2 r1 (--r 1)
+2026-12-29 09:14:17 END   **** Final test accuracy: 78.00. ****
+2026-12-29 09:14:17 START eurosat 1-shot seed 3 r1 (--r 1)
+2026-12-29 09:19:13 END   **** Final test accuracy: 68.16. ****
+2026-12-29 09:19:13 START stanford_cars 1-shot seed 1 r1 (--r 1)
+2026-12-29 09:22:49 END   **** Final test accuracy: 69.82. ****
+2026-12-29 09:22:49 START stanford_cars 1-shot seed 2 r1 (--r 1)
+2026-12-29 09:26:22 END   **** Final test accuracy: 70.02. ****
+2026-12-29 09:26:23 START stanford_cars 1-shot seed 3 r1 (--r 1)
+2026-12-29 09:29:52 END   **** Final test accuracy: 69.54. ****
+2026-12-29 09:29:52 START sun397 1-shot seed 1 r1 (--r 1)
+2026-12-29 09:36:07 END   **** Final test accuracy: 70.37. ****
+2026-12-29 09:36:07 START sun397 1-shot seed 2 r1 (--r 1)
+2026-12-29 09:42:26 END   **** Final test accuracy: 70.27. ****
+2026-12-29 09:42:26 START sun397 1-shot seed 3 r1 (--r 1)
+2026-12-29 09:48:40 END   **** Final test accuracy: 70.41. ****
+2026-12-29 09:48:40 START eurosat 1-shot seed 1 r4 (--r 4)
+2026-12-29 09:53:01 END   **** Final test accuracy: 70.51. ****
+2026-12-29 09:53:01 START eurosat 1-shot seed 2 r4 (--r 4)
+2026-12-29 09:57:58 END   **** Final test accuracy: 77.57. ****
+2026-12-29 09:57:59 START eurosat 1-shot seed 3 r4 (--r 4)
+2026-12-29 10:02:45 END   **** Final test accuracy: 67.89. ****
+2026-12-29 10:02:45 START stanford_cars 1-shot seed 1 r4 (--r 4)
+2026-12-29 10:06:17 END   **** Final test accuracy: 70.45. ****
+2026-12-29 10:06:17 START stanford_cars 1-shot seed 2 r4 (--r 4)
+2026-12-29 10:09:47 END   **** Final test accuracy: 71.04. ****
+2026-12-29 10:09:47 START stanford_cars 1-shot seed 3 r4 (--r 4)
+2026-12-29 10:13:12 END   **** Final test accuracy: 69.82. ****
+2026-12-29 10:13:12 START sun397 1-shot seed 1 r4 (--r 4)
+2026-12-29 10:19:32 END   **** Final test accuracy: 70.04. ****
+2026-12-29 10:19:32 START sun397 1-shot seed 2 r4 (--r 4)
+nohup: ignoring input
+skip logs/ablation/A/eurosat_1s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s3_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-vision.log
+skip logs/ablation/A/sun397_1s_s1_enc-vision.log
+skip logs/ablation/A/sun397_1s_s2_enc-vision.log
+skip logs/ablation/A/sun397_1s_s3_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s1_enc-text.log
+skip logs/ablation/A/eurosat_1s_s2_enc-text.log
+skip logs/ablation/A/eurosat_1s_s3_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-text.log
+skip logs/ablation/A/sun397_1s_s1_enc-text.log
+skip logs/ablation/A/sun397_1s_s2_enc-text.log
+skip logs/ablation/A/sun397_1s_s3_enc-text.log
+skip logs/ablation/A/eurosat_1s_s1_r1.log
+skip logs/ablation/A/eurosat_1s_s2_r1.log
+skip logs/ablation/A/eurosat_1s_s3_r1.log
+skip logs/ablation/A/stanford_cars_1s_s1_r1.log
+skip logs/ablation/A/stanford_cars_1s_s2_r1.log
+skip logs/ablation/A/stanford_cars_1s_s3_r1.log
+skip logs/ablation/A/sun397_1s_s1_r1.log
+skip logs/ablation/A/sun397_1s_s2_r1.log
+skip logs/ablation/A/sun397_1s_s3_r1.log
+skip logs/ablation/A/eurosat_1s_s1_r4.log
+skip logs/ablation/A/eurosat_1s_s2_r4.log
+skip logs/ablation/A/eurosat_1s_s3_r4.log
+skip logs/ablation/A/stanford_cars_1s_s1_r4.log
+skip logs/ablation/A/stanford_cars_1s_s2_r4.log
+skip logs/ablation/A/stanford_cars_1s_s3_r4.log
+skip logs/ablation/A/sun397_1s_s1_r4.log
+2026-12-29 16:34:14 START sun397 1-shot seed 2 r4 (--r 4)
+2026-12-29 16:40:17 END   **** Final test accuracy: 70.06. ****
+2026-12-29 16:40:17 START sun397 1-shot seed 3 r4 (--r 4)
+2026-12-29 16:46:16 END   **** Final test accuracy: 70.25. ****
+2026-12-29 16:46:16 START eurosat 1-shot seed 1 r8 (--r 8)
+2026-12-29 16:50:14 END   **** Final test accuracy: 72.86. ****
+2026-12-29 16:50:14 START eurosat 1-shot seed 2 r8 (--r 8)
+2026-12-29 16:54:39 END   **** Final test accuracy: 75.44. ****
+2026-12-29 16:54:39 START eurosat 1-shot seed 3 r8 (--r 8)
+2026-12-29 16:59:13 END   **** Final test accuracy: 69.47. ****
+2026-12-29 16:59:13 START stanford_cars 1-shot seed 1 r8 (--r 8)
+2026-12-29 17:02:41 END   **** Final test accuracy: 69.71. ****
+2026-12-29 17:02:41 START stanford_cars 1-shot seed 2 r8 (--r 8)
+2026-12-29 17:06:04 END   **** Final test accuracy: 71.70. ****
+2026-12-29 17:06:04 START stanford_cars 1-shot seed 3 r8 (--r 8)
+2026-12-29 17:09:26 END   **** Final test accuracy: 69.31. ****
+2026-12-29 17:09:26 START sun397 1-shot seed 1 r8 (--r 8)
+2026-12-29 17:15:27 END   **** Final test accuracy: 70.09. ****
+2026-12-29 17:15:27 START sun397 1-shot seed 2 r8 (--r 8)
+2026-12-29 17:21:29 END   **** Final test accuracy: 69.82. ****
+2026-12-29 17:21:29 START sun397 1-shot seed 3 r8 (--r 8)
+2026-12-29 17:27:32 END   **** Final test accuracy: 70.16. ****
+2026-12-29 17:27:32 START eurosat 1-shot seed 1 r16 (--r 16)
+2026-12-29 17:31:46 END   **** Final test accuracy: 69.95. ****
+2026-12-29 17:31:46 START eurosat 1-shot seed 2 r16 (--r 16)
+2026-12-29 17:35:55 END   **** Final test accuracy: 77.68. ****
+2026-12-29 17:35:55 START eurosat 1-shot seed 3 r16 (--r 16)
+2026-12-29 17:40:06 END   **** Final test accuracy: 67.01. ****
+2026-12-29 17:40:06 START stanford_cars 1-shot seed 1 r16 (--r 16)
+2026-12-29 17:43:27 END   **** Final test accuracy: 69.79. ****
+2026-12-29 17:43:27 START stanford_cars 1-shot seed 2 r16 (--r 16)
+2026-12-29 17:46:48 END   **** Final test accuracy: 71.79. ****
+2026-12-29 17:46:48 START stanford_cars 1-shot seed 3 r16 (--r 16)
+2026-12-29 17:50:10 END   **** Final test accuracy: 69.22. ****
+2026-12-29 17:50:10 START sun397 1-shot seed 1 r16 (--r 16)
+2026-12-29 17:56:13 END   **** Final test accuracy: 69.69. ****
+2026-12-29 17:56:13 START sun397 1-shot seed 2 r16 (--r 16)
+2026-12-29 18:02:16 END   **** Final test accuracy: 69.81. ****
+2026-12-29 18:02:16 START sun397 1-shot seed 3 r16 (--r 16)
+2026-12-29 18:08:16 END   **** Final test accuracy: 69.73. ****
+2026-12-29 18:08:16 START eurosat 16-shot seed 1 enc-vision (--encoder vision)
+2026-12-29 18:35:49 END   **** Final test accuracy: 91.25. ****
+2026-12-29 18:35:49 START eurosat 16-shot seed 2 enc-vision (--encoder vision)
+2026-12-29 19:03:22 END   **** Final test accuracy: 92.79. ****
+2026-12-29 19:03:22 START eurosat 16-shot seed 3 enc-vision (--encoder vision)
+2026-12-29 19:31:03 END   **** Final test accuracy: 94.16. ****
+2026-12-29 19:31:03 START stanford_cars 16-shot seed 1 enc-vision (--encoder vision)
+nohup: ignoring input
+skip logs/ablation/A/eurosat_1s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s3_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-vision.log
+skip logs/ablation/A/sun397_1s_s1_enc-vision.log
+skip logs/ablation/A/sun397_1s_s2_enc-vision.log
+skip logs/ablation/A/sun397_1s_s3_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s1_enc-text.log
+skip logs/ablation/A/eurosat_1s_s2_enc-text.log
+skip logs/ablation/A/eurosat_1s_s3_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-text.log
+skip logs/ablation/A/sun397_1s_s1_enc-text.log
+skip logs/ablation/A/sun397_1s_s2_enc-text.log
+skip logs/ablation/A/sun397_1s_s3_enc-text.log
+skip logs/ablation/A/eurosat_1s_s1_r1.log
+skip logs/ablation/A/eurosat_1s_s2_r1.log
+skip logs/ablation/A/eurosat_1s_s3_r1.log
+skip logs/ablation/A/stanford_cars_1s_s1_r1.log
+skip logs/ablation/A/stanford_cars_1s_s2_r1.log
+skip logs/ablation/A/stanford_cars_1s_s3_r1.log
+skip logs/ablation/A/sun397_1s_s1_r1.log
+skip logs/ablation/A/sun397_1s_s2_r1.log
+skip logs/ablation/A/sun397_1s_s3_r1.log
+skip logs/ablation/A/eurosat_1s_s1_r4.log
+skip logs/ablation/A/eurosat_1s_s2_r4.log
+skip logs/ablation/A/eurosat_1s_s3_r4.log
+skip logs/ablation/A/stanford_cars_1s_s1_r4.log
+skip logs/ablation/A/stanford_cars_1s_s2_r4.log
+skip logs/ablation/A/stanford_cars_1s_s3_r4.log
+skip logs/ablation/A/sun397_1s_s1_r4.log
+skip logs/ablation/A/sun397_1s_s2_r4.log
+skip logs/ablation/A/sun397_1s_s3_r4.log
+skip logs/ablation/A/eurosat_1s_s1_r8.log
+skip logs/ablation/A/eurosat_1s_s2_r8.log
+skip logs/ablation/A/eurosat_1s_s3_r8.log
+skip logs/ablation/A/stanford_cars_1s_s1_r8.log
+skip logs/ablation/A/stanford_cars_1s_s2_r8.log
+skip logs/ablation/A/stanford_cars_1s_s3_r8.log
+skip logs/ablation/A/sun397_1s_s1_r8.log
+skip logs/ablation/A/sun397_1s_s2_r8.log
+skip logs/ablation/A/sun397_1s_s3_r8.log
+skip logs/ablation/A/eurosat_1s_s1_r16.log
+skip logs/ablation/A/eurosat_1s_s2_r16.log
+skip logs/ablation/A/eurosat_1s_s3_r16.log
+skip logs/ablation/A/stanford_cars_1s_s1_r16.log
+skip logs/ablation/A/stanford_cars_1s_s2_r16.log
+skip logs/ablation/A/stanford_cars_1s_s3_r16.log
+skip logs/ablation/A/sun397_1s_s1_r16.log
+skip logs/ablation/A/sun397_1s_s2_r16.log
+skip logs/ablation/A/sun397_1s_s3_r16.log
+skip logs/ablation/A/eurosat_16s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s3_enc-vision.log
+2026-12-29 20:14:05 START stanford_cars 16-shot seed 1 enc-vision (--encoder vision)
+2026-12-29 20:28:08 END   **** Final test accuracy: 80.01. ****
+2026-12-29 20:28:08 START stanford_cars 16-shot seed 2 enc-vision (--encoder vision)
+2026-12-29 20:42:03 END   **** Final test accuracy: 80.66. ****
+2026-12-29 20:42:03 START stanford_cars 16-shot seed 3 enc-vision (--encoder vision)
+2026-12-29 20:56:20 END   **** Final test accuracy: 80.44. ****
+2026-12-29 20:56:20 START sun397 16-shot seed 1 enc-vision (--encoder vision)
+2026-12-29 21:12:12 END   **** Final test accuracy: 73.81. ****
+2026-12-29 21:12:12 START sun397 16-shot seed 2 enc-vision (--encoder vision)
+2026-12-29 21:28:15 END   **** Final test accuracy: 73.56. ****
+2026-12-29 21:28:15 START sun397 16-shot seed 3 enc-vision (--encoder vision)
+2026-12-29 21:44:06 END   **** Final test accuracy: 73.97. ****
+2026-12-29 21:44:06 START eurosat 16-shot seed 1 enc-text (--encoder text)
+2026-12-29 22:08:21 END   **** Final test accuracy: 86.95. ****
+2026-12-29 22:08:21 START eurosat 16-shot seed 2 enc-text (--encoder text)
+2026-12-29 22:33:16 END   **** Final test accuracy: 87.72. ****
+2026-12-29 22:33:16 START eurosat 16-shot seed 3 enc-text (--encoder text)
+2026-12-29 22:57:30 END   **** Final test accuracy: 87.70. ****
+2026-12-29 22:57:30 START stanford_cars 16-shot seed 1 enc-text (--encoder text)
+2026-12-29 23:22:19 END   **** Final test accuracy: 82.66. ****
+2026-12-29 23:22:19 START stanford_cars 16-shot seed 2 enc-text (--encoder text)
+2026-12-29 23:46:58 END   **** Final test accuracy: 82.88. ****
+2026-12-29 23:46:58 START stanford_cars 16-shot seed 3 enc-text (--encoder text)
+2026-12-30 00:11:32 END   **** Final test accuracy: 82.85. ****
+2026-12-30 00:11:32 START sun397 16-shot seed 1 enc-text (--encoder text)
+2026-12-30 00:55:08 END   **** Final test accuracy: 75.77. ****
+2026-12-30 00:55:08 START sun397 16-shot seed 2 enc-text (--encoder text)
+2026-12-30 01:38:21 END   **** Final test accuracy: 75.42. ****
+2026-12-30 01:38:21 START sun397 16-shot seed 3 enc-text (--encoder text)
+nohup: ignoring input
+skip logs/ablation/A/eurosat_1s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s3_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-vision.log
+skip logs/ablation/A/sun397_1s_s1_enc-vision.log
+skip logs/ablation/A/sun397_1s_s2_enc-vision.log
+skip logs/ablation/A/sun397_1s_s3_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s1_enc-text.log
+skip logs/ablation/A/eurosat_1s_s2_enc-text.log
+skip logs/ablation/A/eurosat_1s_s3_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-text.log
+skip logs/ablation/A/sun397_1s_s1_enc-text.log
+skip logs/ablation/A/sun397_1s_s2_enc-text.log
+skip logs/ablation/A/sun397_1s_s3_enc-text.log
+skip logs/ablation/A/eurosat_1s_s1_r1.log
+skip logs/ablation/A/eurosat_1s_s2_r1.log
+skip logs/ablation/A/eurosat_1s_s3_r1.log
+skip logs/ablation/A/stanford_cars_1s_s1_r1.log
+skip logs/ablation/A/stanford_cars_1s_s2_r1.log
+skip logs/ablation/A/stanford_cars_1s_s3_r1.log
+skip logs/ablation/A/sun397_1s_s1_r1.log
+skip logs/ablation/A/sun397_1s_s2_r1.log
+skip logs/ablation/A/sun397_1s_s3_r1.log
+skip logs/ablation/A/eurosat_1s_s1_r4.log
+skip logs/ablation/A/eurosat_1s_s2_r4.log
+skip logs/ablation/A/eurosat_1s_s3_r4.log
+skip logs/ablation/A/stanford_cars_1s_s1_r4.log
+skip logs/ablation/A/stanford_cars_1s_s2_r4.log
+skip logs/ablation/A/stanford_cars_1s_s3_r4.log
+skip logs/ablation/A/sun397_1s_s1_r4.log
+skip logs/ablation/A/sun397_1s_s2_r4.log
+skip logs/ablation/A/sun397_1s_s3_r4.log
+skip logs/ablation/A/eurosat_1s_s1_r8.log
+skip logs/ablation/A/eurosat_1s_s2_r8.log
+skip logs/ablation/A/eurosat_1s_s3_r8.log
+skip logs/ablation/A/stanford_cars_1s_s1_r8.log
+skip logs/ablation/A/stanford_cars_1s_s2_r8.log
+skip logs/ablation/A/stanford_cars_1s_s3_r8.log
+skip logs/ablation/A/sun397_1s_s1_r8.log
+skip logs/ablation/A/sun397_1s_s2_r8.log
+skip logs/ablation/A/sun397_1s_s3_r8.log
+skip logs/ablation/A/eurosat_1s_s1_r16.log
+skip logs/ablation/A/eurosat_1s_s2_r16.log
+skip logs/ablation/A/eurosat_1s_s3_r16.log
+skip logs/ablation/A/stanford_cars_1s_s1_r16.log
+skip logs/ablation/A/stanford_cars_1s_s2_r16.log
+skip logs/ablation/A/stanford_cars_1s_s3_r16.log
+skip logs/ablation/A/sun397_1s_s1_r16.log
+skip logs/ablation/A/sun397_1s_s2_r16.log
+skip logs/ablation/A/sun397_1s_s3_r16.log
+skip logs/ablation/A/eurosat_16s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s3_enc-vision.log
+skip logs/ablation/A/stanford_cars_16s_s1_enc-vision.log
+skip logs/ablation/A/stanford_cars_16s_s2_enc-vision.log
+skip logs/ablation/A/stanford_cars_16s_s3_enc-vision.log
+skip logs/ablation/A/sun397_16s_s1_enc-vision.log
+skip logs/ablation/A/sun397_16s_s2_enc-vision.log
+skip logs/ablation/A/sun397_16s_s3_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s1_enc-text.log
+skip logs/ablation/A/eurosat_16s_s2_enc-text.log
+skip logs/ablation/A/eurosat_16s_s3_enc-text.log
+skip logs/ablation/A/stanford_cars_16s_s1_enc-text.log
+skip logs/ablation/A/stanford_cars_16s_s2_enc-text.log
+skip logs/ablation/A/stanford_cars_16s_s3_enc-text.log
+skip logs/ablation/A/sun397_16s_s1_enc-text.log
+skip logs/ablation/A/sun397_16s_s2_enc-text.log
+2026-12-30 07:51:23 START sun397 16-shot seed 3 enc-text (--encoder text)
+2026-12-30 08:34:39 END   **** Final test accuracy: 75.60. ****
+2026-12-30 08:34:39 START eurosat 16-shot seed 1 r1 (--r 1)
+2026-12-30 09:06:29 END   **** Final test accuracy: 90.40. ****
+2026-12-30 09:06:29 START eurosat 16-shot seed 2 r1 (--r 1)
+2026-12-30 09:38:33 END   **** Final test accuracy: 92.95. ****
+2026-12-30 09:38:33 START eurosat 16-shot seed 3 r1 (--r 1)
+2026-12-30 10:13:03 END   **** Final test accuracy: 93.30. ****
+2026-12-30 10:13:03 START stanford_cars 16-shot seed 1 r1 (--r 1)
+2026-12-30 10:45:28 END   **** Final test accuracy: 85.06. ****
+2026-12-30 10:45:28 START stanford_cars 16-shot seed 2 r1 (--r 1)
+2026-12-30 11:17:56 END   **** Final test accuracy: 85.34. ****
+2026-12-30 11:17:56 START stanford_cars 16-shot seed 3 r1 (--r 1)
+2026-12-30 11:50:20 END   **** Final test accuracy: 85.50. ****
+2026-12-30 11:50:20 START sun397 16-shot seed 1 r1 (--r 1)
+2026-12-30 12:41:39 END   **** Final test accuracy: 76.30. ****
+2026-12-30 12:41:39 START sun397 16-shot seed 2 r1 (--r 1)
+2026-12-30 13:32:46 END   **** Final test accuracy: 75.91. ****
+2026-12-30 13:32:46 START sun397 16-shot seed 3 r1 (--r 1)
+2026-12-30 14:23:44 END   **** Final test accuracy: 75.96. ****
+2026-12-30 14:23:44 START eurosat 16-shot seed 1 r4 (--r 4)
+nohup: ignoring input
+skip logs/ablation/A/eurosat_1s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s3_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-vision.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-vision.log
+skip logs/ablation/A/sun397_1s_s1_enc-vision.log
+skip logs/ablation/A/sun397_1s_s2_enc-vision.log
+skip logs/ablation/A/sun397_1s_s3_enc-vision.log
+skip logs/ablation/A/eurosat_1s_s1_enc-text.log
+skip logs/ablation/A/eurosat_1s_s2_enc-text.log
+skip logs/ablation/A/eurosat_1s_s3_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s1_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s2_enc-text.log
+skip logs/ablation/A/stanford_cars_1s_s3_enc-text.log
+skip logs/ablation/A/sun397_1s_s1_enc-text.log
+skip logs/ablation/A/sun397_1s_s2_enc-text.log
+skip logs/ablation/A/sun397_1s_s3_enc-text.log
+skip logs/ablation/A/eurosat_1s_s1_r1.log
+skip logs/ablation/A/eurosat_1s_s2_r1.log
+skip logs/ablation/A/eurosat_1s_s3_r1.log
+skip logs/ablation/A/stanford_cars_1s_s1_r1.log
+skip logs/ablation/A/stanford_cars_1s_s2_r1.log
+skip logs/ablation/A/stanford_cars_1s_s3_r1.log
+skip logs/ablation/A/sun397_1s_s1_r1.log
+skip logs/ablation/A/sun397_1s_s2_r1.log
+skip logs/ablation/A/sun397_1s_s3_r1.log
+skip logs/ablation/A/eurosat_1s_s1_r4.log
+skip logs/ablation/A/eurosat_1s_s2_r4.log
+skip logs/ablation/A/eurosat_1s_s3_r4.log
+skip logs/ablation/A/stanford_cars_1s_s1_r4.log
+skip logs/ablation/A/stanford_cars_1s_s2_r4.log
+skip logs/ablation/A/stanford_cars_1s_s3_r4.log
+skip logs/ablation/A/sun397_1s_s1_r4.log
+skip logs/ablation/A/sun397_1s_s2_r4.log
+skip logs/ablation/A/sun397_1s_s3_r4.log
+skip logs/ablation/A/eurosat_1s_s1_r8.log
+skip logs/ablation/A/eurosat_1s_s2_r8.log
+skip logs/ablation/A/eurosat_1s_s3_r8.log
+skip logs/ablation/A/stanford_cars_1s_s1_r8.log
+skip logs/ablation/A/stanford_cars_1s_s2_r8.log
+skip logs/ablation/A/stanford_cars_1s_s3_r8.log
+skip logs/ablation/A/sun397_1s_s1_r8.log
+skip logs/ablation/A/sun397_1s_s2_r8.log
+skip logs/ablation/A/sun397_1s_s3_r8.log
+skip logs/ablation/A/eurosat_1s_s1_r16.log
+skip logs/ablation/A/eurosat_1s_s2_r16.log
+skip logs/ablation/A/eurosat_1s_s3_r16.log
+skip logs/ablation/A/stanford_cars_1s_s1_r16.log
+skip logs/ablation/A/stanford_cars_1s_s2_r16.log
+skip logs/ablation/A/stanford_cars_1s_s3_r16.log
+skip logs/ablation/A/sun397_1s_s1_r16.log
+skip logs/ablation/A/sun397_1s_s2_r16.log
+skip logs/ablation/A/sun397_1s_s3_r16.log
+skip logs/ablation/A/eurosat_16s_s1_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s2_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s3_enc-vision.log
+skip logs/ablation/A/stanford_cars_16s_s1_enc-vision.log
+skip logs/ablation/A/stanford_cars_16s_s2_enc-vision.log
+skip logs/ablation/A/stanford_cars_16s_s3_enc-vision.log
+skip logs/ablation/A/sun397_16s_s1_enc-vision.log
+skip logs/ablation/A/sun397_16s_s2_enc-vision.log
+skip logs/ablation/A/sun397_16s_s3_enc-vision.log
+skip logs/ablation/A/eurosat_16s_s1_enc-text.log
+skip logs/ablation/A/eurosat_16s_s2_enc-text.log
+skip logs/ablation/A/eurosat_16s_s3_enc-text.log
+skip logs/ablation/A/stanford_cars_16s_s1_enc-text.log
+skip logs/ablation/A/stanford_cars_16s_s2_enc-text.log
+skip logs/ablation/A/stanford_cars_16s_s3_enc-text.log
+skip logs/ablation/A/sun397_16s_s1_enc-text.log
+skip logs/ablation/A/sun397_16s_s2_enc-text.log
+skip logs/ablation/A/sun397_16s_s3_enc-text.log
+skip logs/ablation/A/eurosat_16s_s1_r1.log
+skip logs/ablation/A/eurosat_16s_s2_r1.log
+skip logs/ablation/A/eurosat_16s_s3_r1.log
+skip logs/ablation/A/stanford_cars_16s_s1_r1.log
+skip logs/ablation/A/stanford_cars_16s_s2_r1.log
+skip logs/ablation/A/stanford_cars_16s_s3_r1.log
+skip logs/ablation/A/sun397_16s_s1_r1.log
+skip logs/ablation/A/sun397_16s_s2_r1.log
+skip logs/ablation/A/sun397_16s_s3_r1.log
+2026-12-30 16:03:34 START eurosat 16-shot seed 1 r4 (--r 4)
+2026-12-30 16:35:22 END   **** Final test accuracy: 90.98. ****
+2026-12-30 16:35:22 START eurosat 16-shot seed 2 r4 (--r 4)
+2026-12-30 17:08:12 END   **** Final test accuracy: 93.67. ****
+2026-12-30 17:08:12 START eurosat 16-shot seed 3 r4 (--r 4)
+2026-12-30 17:41:45 END   **** Final test accuracy: 93.15. ****
+2026-12-30 17:41:45 START stanford_cars 16-shot seed 1 r4 (--r 4)
+2026-12-30 18:14:13 END   **** Final test accuracy: 86.51. ****
+2026-12-30 18:14:13 START stanford_cars 16-shot seed 2 r4 (--r 4)
+2026-12-30 18:46:53 END   **** Final test accuracy: 86.89. ****
+2026-12-30 18:46:53 START stanford_cars 16-shot seed 3 r4 (--r 4)
+2026-12-30 19:20:07 END   **** Final test accuracy: 86.83. ****
+2026-12-30 19:20:07 START sun397 16-shot seed 1 r4 (--r 4)
+2026-12-30 20:11:19 END   **** Final test accuracy: 76.20. ****
+2026-12-30 20:11:21 START sun397 16-shot seed 2 r4 (--r 4)
+2026-12-30 21:02:34 END   **** Final test accuracy: 75.77. ****
+2026-12-30 21:02:34 START sun397 16-shot seed 3 r4 (--r 4)
+2026-12-30 21:53:34 END   **** Final test accuracy: 76.07. ****
+2026-12-30 21:53:34 START eurosat 16-shot seed 1 r8 (--r 8)
+2026-12-30 22:27:13 END   **** Final test accuracy: 90.89. ****
+2026-12-30 22:27:13 START eurosat 16-shot seed 2 r8 (--r 8)
+2026-12-30 22:59:08 END   **** Final test accuracy: 93.20. ****
+2026-12-30 22:59:08 START eurosat 16-shot seed 3 r8 (--r 8)
+2026-12-30 23:31:28 END   **** Final test accuracy: 93.53. ****
+2026-12-30 23:31:28 START stanford_cars 16-shot seed 1 r8 (--r 8)
+2026-12-31 00:04:05 END   **** Final test accuracy: 86.62. ****
+2026-12-31 00:04:05 START stanford_cars 16-shot seed 2 r8 (--r 8)
+2026-12-31 00:36:40 END   **** Final test accuracy: 87.44. ****
+2026-12-31 00:36:40 START stanford_cars 16-shot seed 3 r8 (--r 8)
+2026-12-31 01:09:11 END   **** Final test accuracy: 87.33. ****
+2026-12-31 01:09:11 START sun397 16-shot seed 1 r8 (--r 8)
+2026-12-31 02:00:20 END   **** Final test accuracy: 76.01. ****
+2026-12-31 02:00:20 START sun397 16-shot seed 2 r8 (--r 8)
+2026-12-31 02:51:42 END   **** Final test accuracy: 75.31. ****
+2026-12-31 02:51:42 START sun397 16-shot seed 3 r8 (--r 8)
+2026-12-31 03:42:58 END   **** Final test accuracy: 75.86. ****
+2026-12-31 03:42:58 START eurosat 16-shot seed 1 r16 (--r 16)
+2026-12-31 04:15:46 END   **** Final test accuracy: 90.93. ****
+2026-12-31 04:15:46 START eurosat 16-shot seed 2 r16 (--r 16)
+2026-12-31 04:48:17 END   **** Final test accuracy: 93.42. ****
+2026-12-31 04:48:17 START eurosat 16-shot seed 3 r16 (--r 16)
+2026-12-31 05:21:14 END   **** Final test accuracy: 93.47. ****
+2026-12-31 05:21:14 START stanford_cars 16-shot seed 1 r16 (--r 16)
+2026-12-31 05:53:42 END   **** Final test accuracy: 86.85. ****
+2026-12-31 05:53:42 START stanford_cars 16-shot seed 2 r16 (--r 16)
+2026-12-31 06:26:13 END   **** Final test accuracy: 87.71. ****
+2026-12-31 06:26:13 START stanford_cars 16-shot seed 3 r16 (--r 16)
+2026-12-31 06:58:29 END   **** Final test accuracy: 86.88. ****
+2026-12-31 06:58:29 START sun397 16-shot seed 1 r16 (--r 16)
+2026-12-31 07:49:30 END   **** Final test accuracy: 75.41. ****
+2026-12-31 07:49:30 START sun397 16-shot seed 2 r16 (--r 16)
+2026-12-31 08:40:37 END   **** Final test accuracy: 75.14. ****
+2026-12-31 08:40:37 START sun397 16-shot seed 3 r16 (--r 16)
+2026-12-31 09:31:46 END   **** Final test accuracy: 75.51. ****
