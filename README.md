@@ -148,6 +148,29 @@ On EuroSAT the seed std is large (1.5–3), so only large differences are meanin
 
 Script: `scripts/run_ablation_A.sh`, logs: `logs/ablation/A/`.
 
+#### B. Does the ablation depend on the number of shots? Encoder and rank on 1 / 4 / 16 shots
+
+The paper's ablation uses only 4 shots. We repeat the two axes with the largest (encoder) and the most debated (rank) effect at 1 and 16 shots on the same three datasets (3 seeds; 4-shot numbers from A; baseline = our reproduction). Mean accuracy; std in the logs.
+
+| Config | EuroSAT 1 | EuroSAT 4 | EuroSAT 16 | Cars 1 | Cars 4 | Cars 16 | SUN397 1 | SUN397 4 | SUN397 16 |
+|---|---|---|---|---|---|---|---|---|---|
+| **baseline** (both, r=2) | **71.18** | **85.11** | **92.51** | **69.81** | **77.13** | **86.33** | **70.22** | **72.79** | **76.21** |
+| vision only | 71.68 | 86.69 | 92.73 | 67.50 | 72.26 | 80.37 | 67.86 | 70.26 | 73.78 |
+| text only | 55.33 | 76.83 | 87.46 | 69.52 | 75.55 | 82.80 | 70.18 | 72.44 | 75.60 |
+| r=1 | 71.80 | 85.05 | 92.22 | 69.79 | 76.97 | 85.30 | 70.35 | 72.83 | 76.06 |
+| r=4 | 71.99 | 84.65 | 92.60 | 70.44 | 77.39 | 86.74 | 70.12 | 72.52 | 76.01 |
+| r=8 | 72.59 | 84.69 | 92.54 | 70.24 | 77.38 | 87.13 | 70.02 | 72.24 | 75.73 |
+| r=16 | 71.55 | 84.70 | 92.61 | 70.27 | 77.06 | 87.15 | 69.74 | 72.45 | 75.35 |
+
+EuroSAT 1-shot has a very large seed std (3–9), so its differences are not meaningful except for text-only.
+
+**Findings:**
+- **Encoders:** "both encoders" stays the best choice for StanfordCars and SUN397 at every number of shots, and on StanfordCars adapting both becomes *more* important with more data (vision-only: −2.3 → −4.9 → −6.0; text-only: −0.3 → −1.6 → −3.5). On EuroSAT vision-only is as good as or better than both at all shots (as the paper says), and the cost of not adapting the vision encoder shrinks with more data (−15.9 → −8.3 → −5.1).
+- **Rank:** the best rank depends on the dataset *and* on the number of shots. On StanfordCars a higher rank **helps at 16 shots** (r=8/16: +0.8 over r=2), the opposite of the paper's 4-shot observation that a high rank hurts on StanfordCars; at 4 shots rank barely matters. On SUN397 a lower rank is slightly better at every number of shots (r=16: −0.5 to −0.9), the trend the paper reports for ImageNet. On EuroSAT rank has no effect.
+- **Conclusion:** the paper's ablation at a single number of shots does not transfer to other shot settings. The fixed r=2 is a good compromise, but with more data on fine-grained datasets a larger rank would be better.
+
+Script: `scripts/run_ablation_A.sh` with `K=1` / `K=16` and `ONLY="enc-vision enc-text r1 r4 r8 r16"`, logs: `logs/ablation/A/*_1s_*`, `*_16s_*`.
+
 #### D. Regularization on the datasets where CLIP-LoRA underperforms (4-shot, 3 seeds)
 
 The paper notes that CLIP-LoRA underperforms on Food101 and OxfordPets and attributes this to the lack of explicit regularization. We reproduced the issue (Food101: all few-shot results below zero-shot; OxfordPets: 4-shot below 1-shot) and test stronger regularization through existing arguments only: dropout before LoRA, fewer iterations, lower learning rate. DTD (where LoRA helps a lot) is a control.
