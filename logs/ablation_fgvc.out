@@ -1,0 +1,193 @@
+nohup: ignoring input
+2026-12-31 09:44:07 START fgvc 4-shot seed 1 enc-vision (--encoder vision)
+2026-12-31 09:50:06 END   **** Final test accuracy: 36.24. ****
+2026-12-31 09:50:06 START fgvc 4-shot seed 2 enc-vision (--encoder vision)
+2026-12-31 09:55:48 END   **** Final test accuracy: 35.61. ****
+2026-12-31 09:55:48 START fgvc 4-shot seed 3 enc-vision (--encoder vision)
+2026-12-31 10:01:39 END   **** Final test accuracy: 35.07. ****
+2026-12-31 10:01:39 START fgvc 4-shot seed 1 enc-text (--encoder text)
+2026-12-31 10:08:00 END   **** Final test accuracy: 35.76. ****
+2026-12-31 10:08:00 START fgvc 4-shot seed 2 enc-text (--encoder text)
+2026-12-31 10:14:22 END   **** Final test accuracy: 34.35. ****
+2026-12-31 10:14:22 START fgvc 4-shot seed 3 enc-text (--encoder text)
+2026-12-31 10:20:45 END   **** Final test accuracy: 35.25. ****
+2026-12-31 10:20:45 START fgvc 4-shot seed 1 r1 (--r 1)
+2026-12-31 10:28:55 END   **** Final test accuracy: 39.51. ****
+2026-12-31 10:28:55 START fgvc 4-shot seed 2 r1 (--r 1)
+2026-12-31 10:37:07 END   **** Final test accuracy: 37.11. ****
+2026-12-31 10:37:07 START fgvc 4-shot seed 3 r1 (--r 1)
+2026-12-31 10:45:14 END   **** Final test accuracy: 37.86. ****
+2026-12-31 10:45:14 START fgvc 4-shot seed 1 r4 (--r 4)
+2026-12-31 10:53:30 END   **** Final test accuracy: 37.92. ****
+2026-12-31 10:53:30 START fgvc 4-shot seed 2 r4 (--r 4)
+2026-12-31 11:01:44 END   **** Final test accuracy: 37.14. ****
+2026-12-31 11:01:44 START fgvc 4-shot seed 3 r4 (--r 4)
+2026-12-31 11:10:01 END   **** Final test accuracy: 39.24. ****
+2026-12-31 11:10:01 START fgvc 4-shot seed 1 r8 (--r 8)
+2026-12-31 11:18:24 END   **** Final test accuracy: 36.99. ****
+2026-12-31 11:18:24 START fgvc 4-shot seed 2 r8 (--r 8)
+2026-12-31 11:26:31 END   **** Final test accuracy: 35.91. ****
+2026-12-31 11:26:31 START fgvc 4-shot seed 3 r8 (--r 8)
+2026-12-31 11:34:42 END   **** Final test accuracy: 37.74. ****
+2026-12-31 11:34:42 START fgvc 4-shot seed 1 r16 (--r 16)
+2026-12-31 11:42:53 END   **** Final test accuracy: 38.97. ****
+2026-12-31 11:42:53 START fgvc 4-shot seed 2 r16 (--r 16)
+2026-12-31 11:51:19 END   **** Final test accuracy: 36.90. ****
+2026-12-31 11:51:19 START fgvc 4-shot seed 3 r16 (--r 16)
+2026-12-31 11:59:34 END   **** Final test accuracy: 37.59. ****
+2026-12-31 11:59:34 START fgvc 4-shot seed 1 m-q_r2 (--params q)
+2026-12-31 12:07:07 END   **** Final test accuracy: 36.39. ****
+2026-12-31 12:07:07 START fgvc 4-shot seed 2 m-q_r2 (--params q)
+2026-12-31 12:14:32 END   **** Final test accuracy: 36.39. ****
+2026-12-31 12:14:32 START fgvc 4-shot seed 3 m-q_r2 (--params q)
+2026-12-31 12:22:01 END   **** Final test accuracy: 36.24. ****
+2026-12-31 12:22:01 START fgvc 4-shot seed 1 m-k_r2 (--params k)
+2026-12-31 12:29:40 END   **** Final test accuracy: 35.73. ****
+2026-12-31 12:29:40 START fgvc 4-shot seed 2 m-k_r2 (--params k)
+2026-12-31 12:37:05 END   **** Final test accuracy: 36.06. ****
+2026-12-31 12:37:05 START fgvc 4-shot seed 3 m-k_r2 (--params k)
+2026-12-31 12:44:34 END   **** Final test accuracy: 36.24. ****
+2026-12-31 12:44:34 START fgvc 4-shot seed 1 m-v_r2 (--params v)
+2026-12-31 12:52:10 END   **** Final test accuracy: 37.56. ****
+2026-12-31 12:52:10 START fgvc 4-shot seed 2 m-v_r2 (--params v)
+2026-12-31 12:59:47 END   **** Final test accuracy: 35.85. ****
+2026-12-31 12:59:47 START fgvc 4-shot seed 3 m-v_r2 (--params v)
+2026-12-31 13:07:10 END   **** Final test accuracy: 36.93. ****
+2026-12-31 13:07:10 START fgvc 4-shot seed 1 m-o_r2 (--params o)
+2026-12-31 13:14:31 END   **** Final test accuracy: 37.59. ****
+2026-12-31 13:14:31 START fgvc 4-shot seed 2 m-o_r2 (--params o)
+2026-12-31 13:21:54 END   **** Final test accuracy: 35.40. ****
+2026-12-31 13:21:54 START fgvc 4-shot seed 3 m-o_r2 (--params o)
+2026-12-31 13:29:21 END   **** Final test accuracy: 36.87. ****
+2026-12-31 13:29:21 START fgvc 4-shot seed 1 m-qk_r2 (--params q k)
+2026-12-31 13:37:18 END   **** Final test accuracy: 38.97. ****
+2026-12-31 13:37:18 START fgvc 4-shot seed 2 m-qk_r2 (--params q k)
+2026-12-31 13:45:14 END   **** Final test accuracy: 37.26. ****
+2026-12-31 13:45:14 START fgvc 4-shot seed 3 m-qk_r2 (--params q k)
+2026-12-31 13:53:03 END   **** Final test accuracy: 36.30. ****
+2026-12-31 13:53:03 START fgvc 4-shot seed 1 m-qkvo_r2 (--params q k v o)
+2026-12-31 14:01:46 END   **** Final test accuracy: 37.77. ****
+2026-12-31 14:01:46 START fgvc 4-shot seed 2 m-qkvo_r2 (--params q k v o)
+2026-12-31 14:10:26 END   **** Final test accuracy: 35.64. ****
+2026-12-31 14:10:26 START fgvc 4-shot seed 3 m-qkvo_r2 (--params q k v o)
+2026-12-31 14:19:06 END   **** Final test accuracy: 37.92. ****
+2026-12-31 14:19:06 START fgvc 4-shot seed 1 pos-half-up (--position half-up)
+2026-12-31 14:25:39 END   **** Final test accuracy: 36.84. ****
+2026-12-31 14:25:39 START fgvc 4-shot seed 2 pos-half-up (--position half-up)
+2026-12-31 14:32:02 END   **** Final test accuracy: 37.17. ****
+2026-12-31 14:32:02 START fgvc 4-shot seed 3 pos-half-up (--position half-up)
+2026-12-31 14:38:31 END   **** Final test accuracy: 37.89. ****
+2026-12-31 14:38:31 START fgvc 4-shot seed 1 pos-half-bottom (--position half-bottom)
+2026-12-31 14:46:23 END   **** Final test accuracy: 35.37. ****
+2026-12-31 14:46:23 START fgvc 4-shot seed 2 pos-half-bottom (--position half-bottom)
+2026-12-31 14:54:15 END   **** Final test accuracy: 35.76. ****
+2026-12-31 14:54:15 START fgvc 4-shot seed 3 pos-half-bottom (--position half-bottom)
+2026-12-31 15:02:10 END   **** Final test accuracy: 35.01. ****
+2026-12-31 15:02:10 START fgvc 4-shot seed 1 m-q_r16 (--params q --r 16)
+2026-12-31 15:09:33 END   **** Final test accuracy: 37.80. ****
+2026-12-31 15:09:33 START fgvc 4-shot seed 2 m-q_r16 (--params q --r 16)
+2026-12-31 15:16:56 END   **** Final test accuracy: 36.66. ****
+2026-12-31 15:16:56 START fgvc 4-shot seed 3 m-q_r16 (--params q --r 16)
+2026-12-31 15:24:20 END   **** Final test accuracy: 35.97. ****
+2026-12-31 15:24:20 START fgvc 4-shot seed 1 m-k_r16 (--params k --r 16)
+2026-12-31 15:31:50 END   **** Final test accuracy: 38.79. ****
+2026-12-31 15:31:50 START fgvc 4-shot seed 2 m-k_r16 (--params k --r 16)
+2026-12-31 15:39:23 END   **** Final test accuracy: 38.91. ****
+2026-12-31 15:39:23 START fgvc 4-shot seed 3 m-k_r16 (--params k --r 16)
+2026-12-31 15:46:55 END   **** Final test accuracy: 37.17. ****
+2026-12-31 15:46:55 START fgvc 4-shot seed 1 m-v_r16 (--params v --r 16)
+2026-12-31 15:54:18 END   **** Final test accuracy: 37.53. ****
+2026-12-31 15:54:18 START fgvc 4-shot seed 2 m-v_r16 (--params v --r 16)
+2026-12-31 16:01:51 END   **** Final test accuracy: 37.14. ****
+2026-12-31 16:01:51 START fgvc 4-shot seed 3 m-v_r16 (--params v --r 16)
+2026-12-31 16:09:15 END   **** Final test accuracy: 38.46. ****
+2026-12-31 16:09:15 START fgvc 4-shot seed 1 m-o_r16 (--params o --r 16)
+2026-12-31 16:16:44 END   **** Final test accuracy: 38.19. ****
+2026-12-31 16:16:44 START fgvc 4-shot seed 2 m-o_r16 (--params o --r 16)
+2026-12-31 16:24:05 END   **** Final test accuracy: 36.72. ****
+2026-12-31 16:24:05 START fgvc 4-shot seed 3 m-o_r16 (--params o --r 16)
+2026-12-31 16:31:23 END   **** Final test accuracy: 36.78. ****
+2026-12-31 16:31:23 START fgvc 4-shot seed 1 m-qk_r16 (--params q k --r 16)
+2026-12-31 16:39:07 END   **** Final test accuracy: 37.50. ****
+2026-12-31 16:39:07 START fgvc 4-shot seed 2 m-qk_r16 (--params q k --r 16)
+2026-12-31 16:46:56 END   **** Final test accuracy: 36.39. ****
+2026-12-31 16:46:56 START fgvc 4-shot seed 3 m-qk_r16 (--params q k --r 16)
+2026-12-31 16:54:55 END   **** Final test accuracy: 37.11. ****
+2026-12-31 16:54:55 START fgvc 4-shot seed 1 m-qkvo_r16 (--params q k v o --r 16)
+2026-12-31 17:03:40 END   **** Final test accuracy: 36.96. ****
+2026-12-31 17:03:40 START fgvc 4-shot seed 2 m-qkvo_r16 (--params q k v o --r 16)
+2026-12-31 17:12:24 END   **** Final test accuracy: 35.55. ****
+2026-12-31 17:12:24 START fgvc 4-shot seed 3 m-qkvo_r16 (--params q k v o --r 16)
+2026-12-31 17:20:57 END   **** Final test accuracy: 36.78. ****
+2026-12-31 17:20:57 START fgvc 1-shot seed 1 enc-vision (--encoder vision)
+2026-12-31 17:23:45 END   **** Final test accuracy: 27.84. ****
+2026-12-31 17:23:45 START fgvc 1-shot seed 2 enc-vision (--encoder vision)
+2026-12-31 17:26:25 END   **** Final test accuracy: 28.32. ****
+2026-12-31 17:26:25 START fgvc 1-shot seed 3 enc-vision (--encoder vision)
+2026-12-31 17:29:04 END   **** Final test accuracy: 29.31. ****
+2026-12-31 17:29:04 START fgvc 1-shot seed 1 enc-text (--encoder text)
+2026-12-31 17:32:03 END   **** Final test accuracy: 28.47. ****
+2026-12-31 17:32:03 START fgvc 1-shot seed 2 enc-text (--encoder text)
+2026-12-31 17:35:07 END   **** Final test accuracy: 29.58. ****
+2026-12-31 17:35:07 START fgvc 1-shot seed 3 enc-text (--encoder text)
+2026-12-31 17:38:09 END   **** Final test accuracy: 29.70. ****
+2026-12-31 17:38:09 START fgvc 1-shot seed 1 r1 (--r 1)
+2026-12-31 17:41:46 END   **** Final test accuracy: 29.16. ****
+2026-12-31 17:41:46 START fgvc 1-shot seed 2 r1 (--r 1)
+2026-12-31 17:45:17 END   **** Final test accuracy: 31.17. ****
+2026-12-31 17:45:17 START fgvc 1-shot seed 3 r1 (--r 1)
+2026-12-31 17:48:36 END   **** Final test accuracy: 32.10. ****
+2026-12-31 17:48:36 START fgvc 1-shot seed 1 r4 (--r 4)
+2026-12-31 17:52:01 END   **** Final test accuracy: 28.62. ****
+2026-12-31 17:52:01 START fgvc 1-shot seed 2 r4 (--r 4)
+2026-12-31 17:55:30 END   **** Final test accuracy: 30.81. ****
+2026-12-31 17:55:30 START fgvc 1-shot seed 3 r4 (--r 4)
+2026-12-31 17:58:52 END   **** Final test accuracy: 30.93. ****
+2026-12-31 17:58:52 START fgvc 1-shot seed 1 r8 (--r 8)
+2026-12-31 18:02:24 END   **** Final test accuracy: 27.27. ****
+2026-12-31 18:02:24 START fgvc 1-shot seed 2 r8 (--r 8)
+2026-12-31 18:06:01 END   **** Final test accuracy: 29.88. ****
+2026-12-31 18:06:01 START fgvc 1-shot seed 3 r8 (--r 8)
+2026-12-31 18:09:21 END   **** Final test accuracy: 30.93. ****
+2026-12-31 18:09:21 START fgvc 1-shot seed 1 r16 (--r 16)
+2026-12-31 18:12:53 END   **** Final test accuracy: 27.00. ****
+2026-12-31 18:12:53 START fgvc 1-shot seed 2 r16 (--r 16)
+2026-12-31 18:16:14 END   **** Final test accuracy: 28.68. ****
+2026-12-31 18:16:14 START fgvc 1-shot seed 3 r16 (--r 16)
+2026-12-31 18:19:37 END   **** Final test accuracy: 29.94. ****
+2026-12-31 18:19:37 START fgvc 16-shot seed 1 enc-vision (--encoder vision)
+2026-12-31 18:34:57 END   **** Final test accuracy: 49.59. ****
+2026-12-31 18:34:57 START fgvc 16-shot seed 2 enc-vision (--encoder vision)
+2026-12-31 18:50:30 END   **** Final test accuracy: 50.14. ****
+2026-12-31 18:50:30 START fgvc 16-shot seed 3 enc-vision (--encoder vision)
+2026-12-31 19:05:51 END   **** Final test accuracy: 48.36. ****
+2026-12-31 19:05:51 START fgvc 16-shot seed 1 enc-text (--encoder text)
+2026-12-31 19:23:36 END   **** Final test accuracy: 45.54. ****
+2026-12-31 19:23:36 START fgvc 16-shot seed 2 enc-text (--encoder text)
+2026-12-31 19:41:06 END   **** Final test accuracy: 44.31. ****
+2026-12-31 19:41:06 START fgvc 16-shot seed 3 enc-text (--encoder text)
+2026-12-31 19:58:49 END   **** Final test accuracy: 44.82. ****
+2026-12-31 19:58:49 START fgvc 16-shot seed 1 r1 (--r 1)
+2026-12-31 20:24:04 END   **** Final test accuracy: 54.70. ****
+2026-12-31 20:24:04 START fgvc 16-shot seed 2 r1 (--r 1)
+2026-12-31 20:49:12 END   **** Final test accuracy: 54.16. ****
+2026-12-31 20:49:12 START fgvc 16-shot seed 3 r1 (--r 1)
+2026-12-31 21:14:30 END   **** Final test accuracy: 54.79. ****
+2026-12-31 21:14:30 START fgvc 16-shot seed 1 r4 (--r 4)
+2026-12-31 21:39:30 END   **** Final test accuracy: 56.50. ****
+2026-12-31 21:39:30 START fgvc 16-shot seed 2 r4 (--r 4)
+2026-12-31 22:05:03 END   **** Final test accuracy: 55.75. ****
+2026-12-31 22:05:03 START fgvc 16-shot seed 3 r4 (--r 4)
+2026-12-31 22:30:23 END   **** Final test accuracy: 55.81. ****
+2026-12-31 22:30:23 START fgvc 16-shot seed 1 r8 (--r 8)
+2026-12-31 22:55:42 END   **** Final test accuracy: 57.31. ****
+2026-12-31 22:55:42 START fgvc 16-shot seed 2 r8 (--r 8)
+2026-12-31 23:21:28 END   **** Final test accuracy: 55.15. ****
+2026-12-31 23:21:28 START fgvc 16-shot seed 3 r8 (--r 8)
+2026-12-31 23:47:02 END   **** Final test accuracy: 55.81. ****
+2026-12-31 23:47:02 START fgvc 16-shot seed 1 r16 (--r 16)
+2027-01-01 00:12:15 END   **** Final test accuracy: 57.31. ****
+2027-01-01 00:12:15 START fgvc 16-shot seed 2 r16 (--r 16)
+2027-01-01 00:37:28 END   **** Final test accuracy: 56.86. ****
+2027-01-01 00:37:28 START fgvc 16-shot seed 3 r16 (--r 16)
+2027-01-01 01:03:05 END   **** Final test accuracy: 57.40. ****
