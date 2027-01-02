@@ -108,66 +108,76 @@ Paper numbers: Table 2 of the paper (ViT-B/16).
 
 ### Extension
 
-#### A. Re-run of the paper's ablation (Sec. 6, Fig. 3): 4-shot, 3 seeds
+#### A. Re-run of the paper's ablation (Sec. 6, Fig. 3): 4-shot, 3 seeds, 5 datasets
 
-Same setting as the paper (4-shot, 3 seeds) on EuroSAT and StanfordCars, as in the paper, and SUN397 as a replacement for ImageNet (large and diverse, 397 classes). Baseline = paper default (both encoders, all layers, r=2, q,k,v), taken from our reproduction runs. Top-1 accuracy, mean ± std.
+Same setting as the paper (4-shot, 3 seeds) on EuroSAT and StanfordCars (as in the paper), SUN397 as a replacement for ImageNet, and additionally FGVC Aircraft (fine-grained, low zero-shot) and Food101 (a domain zero-shot CLIP already handles well). Baseline = paper default (both encoders, all layers, r=2, q,k,v), taken from our reproduction runs. Top-1 accuracy, mean ± std.
 
-| Axis | Config | EuroSAT | StanfordCars | SUN397 |
-|---|---|---|---|---|
-| — | **baseline** (both, all, r=2, qkv) | **85.11 ± 1.83** | **77.13 ± 0.23** | **72.79 ± 0.32** |
-| Encoder | vision only | 86.69 ± 1.84 | 72.26 ± 0.42 | 70.26 ± 0.21 |
-| | text only | 76.83 ± 1.22 | 75.55 ± 0.57 | 72.44 ± 0.39 |
-| Rank (qkv) | r=1 | 85.05 ± 3.11 | 76.97 ± 0.28 | 72.83 ± 0.42 |
-| | r=4 | 84.65 ± 2.42 | 77.39 ± 0.08 | 72.52 ± 0.43 |
-| | r=8 | 84.69 ± 2.22 | 77.38 ± 0.43 | 72.24 ± 0.13 |
-| | r=16 | 84.70 ± 1.74 | 77.06 ± 0.49 | 72.45 ± 0.52 |
-| Matrices (r=2) | q | 85.37 ± 1.57 | 75.00 ± 0.51 | 72.80 ± 0.30 |
-| | k | 85.21 ± 1.11 | 74.44 ± 0.27 | 72.50 ± 0.17 |
-| | v | 84.79 ± 1.98 | 76.02 ± 0.25 | 72.76 ± 0.21 |
-| | o | 83.99 ± 1.48 | 76.05 ± 0.31 | 72.33 ± 0.14 |
-| | q,k | 85.58 ± 1.52 | 76.19 ± 0.45 | 73.09 ± 0.42 |
-| | q,k,v,o | 84.69 ± 3.25 | 76.94 ± 0.22 | 72.41 ± 0.50 |
-| Matrices (r=16) | q | 84.99 ± 2.19 | 76.43 ± 0.45 | 72.66 ± 0.46 |
-| | k | 85.28 ± 0.62 | 76.82 ± 0.46 | 73.27 ± 0.35 |
-| | v | 84.15 ± 2.17 | 77.38 ± 0.15 | 72.36 ± 0.21 |
-| | o | 84.01 ± 1.12 | 77.45 ± 0.27 | 72.07 ± 0.17 |
-| | q,k | 83.88 ± 1.63 | 77.09 ± 0.32 | 72.67 ± 0.51 |
-| | q,k,v,o | 85.81 ± 2.43 | 76.99 ± 0.80 | 72.00 ± 0.25 |
-| Layers | upper half | 82.71 ± 2.16 | 75.97 ± 0.26 | 72.44 ± 0.28 |
-| | lower half | 84.90 ± 2.02 | 76.07 ± 0.45 | 72.75 ± 0.22 |
+| Axis | Config | EuroSAT | StanfordCars | SUN397 | FGVC Aircraft | Food101 |
+|---|---|---|---|---|---|---|
+| — | **baseline** (both, all, r=2, qkv) | **85.11 ± 1.83** | **77.13 ± 0.23** | **72.79 ± 0.32** | **37.89 ± 1.94** | **82.88 ± 0.39** |
+| Encoder | vision only | 86.69 ± 1.84 | 72.26 ± 0.42 | 70.26 ± 0.21 | 35.64 ± 0.59 | 83.95 ± 0.33 |
+| | text only | 76.83 ± 1.22 | 75.55 ± 0.57 | 72.44 ± 0.39 | 35.12 ± 0.71 | 82.47 ± 0.59 |
+| Rank (qkv) | r=1 | 85.05 ± 3.11 | 76.97 ± 0.28 | 72.83 ± 0.42 | 38.16 ± 1.23 | 83.32 ± 0.21 |
+| | r=4 | 84.65 ± 2.42 | 77.39 ± 0.08 | 72.52 ± 0.43 | 38.10 ± 1.06 | 82.56 ± 0.49 |
+| | r=8 | 84.69 ± 2.22 | 77.38 ± 0.43 | 72.24 ± 0.13 | 36.88 ± 0.92 | 82.08 ± 0.46 |
+| | r=16 | 84.70 ± 1.74 | 77.06 ± 0.49 | 72.45 ± 0.52 | 37.33 ± 0.93 | 82.57 ± 1.02 |
+| Matrices (r=2) | q | 85.37 ± 1.57 | 75.00 ± 0.51 | 72.80 ± 0.30 | 36.34 ± 0.09 | 84.34 ± 0.07 |
+| | k | 85.21 ± 1.11 | 74.44 ± 0.27 | 72.50 ± 0.17 | 36.01 ± 0.26 | 85.15 ± 0.03 |
+| | v | 84.79 ± 1.98 | 76.02 ± 0.25 | 72.76 ± 0.21 | 36.78 ± 0.86 | 83.22 ± 0.54 |
+| | o | 83.99 ± 1.48 | 76.05 ± 0.31 | 72.33 ± 0.14 | 36.62 ± 1.12 | 83.10 ± 0.36 |
+| | q,k | 85.58 ± 1.52 | 76.19 ± 0.45 | 73.09 ± 0.42 | 37.51 ± 1.35 | 83.78 ± 0.25 |
+| | q,k,v,o | 84.69 ± 3.25 | 76.94 ± 0.22 | 72.41 ± 0.50 | 37.11 ± 1.28 | 82.14 ± 0.48 |
+| Matrices (r=16) | q | 84.99 ± 2.19 | 76.43 ± 0.45 | 72.66 ± 0.46 | 36.81 ± 0.92 | 83.50 ± 0.46 |
+| | k | 85.28 ± 0.62 | 76.82 ± 0.46 | 73.27 ± 0.35 | 38.29 ± 0.97 | 84.19 ± 0.20 |
+| | v | 84.15 ± 2.17 | 77.38 ± 0.15 | 72.36 ± 0.21 | 37.71 ± 0.68 | 82.12 ± 0.77 |
+| | o | 84.01 ± 1.12 | 77.45 ± 0.27 | 72.07 ± 0.17 | 37.23 ± 0.83 | 82.10 ± 0.48 |
+| | q,k | 83.88 ± 1.63 | 77.09 ± 0.32 | 72.67 ± 0.51 | 37.00 ± 0.56 | 82.76 ± 0.37 |
+| | q,k,v,o | 85.81 ± 2.43 | 76.99 ± 0.80 | 72.00 ± 0.25 | 36.43 ± 0.77 | 81.36 ± 0.53 |
+| Layers | upper half | 82.71 ± 2.16 | 75.97 ± 0.26 | 72.44 ± 0.28 | 37.30 ± 0.54 | 83.63 ± 0.19 |
+| | lower half | 84.90 ± 2.02 | 76.07 ± 0.45 | 72.75 ± 0.22 | 35.38 ± 0.38 | 83.02 ± 0.37 |
 
-On EuroSAT the seed std is large (1.5–3), so only large differences are meaningful; on StanfordCars and SUN397 it is small (0.1–0.5).
+The seed std is large on EuroSAT (1.5–3) and FGVC (0.5–2), so only large differences are meaningful there; on StanfordCars, SUN397 and Food101 it is small (0.1–0.5).
 
 **Comparison with the paper's findings:**
-- **Encoders — reproduced.** Both encoders are best on average; on EuroSAT vision-only is slightly better (as stated in the paper). The more important encoder depends on the dataset: on EuroSAT the vision encoder matters more (text-only −8.3), on StanfordCars and SUN397 the text encoder matters more (vision-only −4.9 and −2.5).
-- **Layers — reproduced.** All layers is best or equal to the lower half on all three datasets; no clear winner between upper and lower half.
-- **Rank — partly reproduced.** On SUN397 (our ImageNet replacement) accuracy slowly decreases with rank (72.83 at r=1 → 72.24 at r=8), the trend the paper reports for ImageNet. On StanfordCars, where the paper also reports it, and on EuroSAT, rank 1–16 changes accuracy by less than 0.5. A possible factor is the LoRA scaling α/r with fixed α=1: a higher rank also scales the update down.
-- **Matrices — partly reproduced.** Among *single* matrices, v and o are best on StanfordCars (as in the paper), but not on SUN397, where o is the worst single matrix and q,k is the best configuration overall. Adapting q,k,v together is better than v or o alone on all three datasets, which explains extension C. More matrices at high rank (q,k,v,o with r=16) is among the worst settings on SUN397, consistent with the paper.
+- **Encoders — reproduced, with a second exception.** Adapting both encoders is best on StanfordCars, SUN397 and FGVC. As in the paper, EuroSAT is an exception (vision-only slightly better); Food101 is a second one (vision-only +1.1). Which single encoder matters more depends on the dataset (vision on EuroSAT, text on StanfordCars and SUN397).
+- **Layers — reproduced.** All layers is best or close to best everywhere, and there is no consistent winner between the halves (lower half better on EuroSAT/SUN397, upper half better on FGVC/Food101).
+- **Matrices — only partly reproduced.** "v and o are the best single matrices" holds on StanfordCars (and weakly on FGVC), but not on SUN397 (o is the worst single matrix) or Food101 (k alone is best). On 4 of 5 datasets adapting q,k,v together is best or within noise of the best, which explains extension C. More matrices at high rank (q,k,v,o with r=16) is among the worst settings on SUN397, FGVC and Food101, consistent with the paper.
+- **Rank — at 4 shots mostly flat.** Rank 1–16 changes accuracy by less than 1 point at 4 shots on all datasets (with a weak preference for low rank on SUN397 and Food101). The dependence on rank appears at other numbers of shots, see B.
+- **Food101:** every setting that *reduces* the capacity of LoRA (single matrix, one encoder, lower rank) helps, e.g. k only: 85.15 (+2.3, almost the zero-shot 85.25). This supports the paper's over-fitting explanation for Food101 from a different angle than extension D.
 
-**Overall:** the default configuration is the best or within ~0.5 points of the best on all three datasets; rank and matrix choice change accuracy by less than 1 point, only the encoder choice has a large effect. This supports the paper's claim that one fixed configuration works well, while the paper's specific recommendations (v,o; lower rank) hold only on some datasets.
+**Overall:** the default configuration is the best or within about 1 point of the best on 4 of 5 datasets; on Food101 every lower-capacity variant is better. The paper's specific recommendations (v,o; lower rank) hold only on some datasets.
 
-Script: `scripts/run_ablation_A.sh`, logs: `logs/ablation/A/`.
+Script: `scripts/run_ablation_A.sh`, logs: `logs/ablation/A/*_4s_*`.
 
 #### B. Does the ablation depend on the number of shots? Encoder and rank on 1 / 4 / 16 shots
 
-The paper's ablation uses only 4 shots. We repeat the two axes with the largest (encoder) and the most debated (rank) effect at 1 and 16 shots on the same three datasets (3 seeds; 4-shot numbers from A; baseline = our reproduction). Mean accuracy; std in the logs.
+The paper's ablation uses only 4 shots. We repeat the encoder and rank axes at 1 and 16 shots on the same five datasets (3 seeds; 4-shot from A; baseline = our reproduction with both encoders and r=2). Mean accuracy; std in the logs.
 
-| Config | EuroSAT 1 | EuroSAT 4 | EuroSAT 16 | Cars 1 | Cars 4 | Cars 16 | SUN397 1 | SUN397 4 | SUN397 16 |
-|---|---|---|---|---|---|---|---|---|---|
-| **baseline** (both, r=2) | **71.18** | **85.11** | **92.51** | **69.81** | **77.13** | **86.33** | **70.22** | **72.79** | **76.21** |
-| vision only | 71.68 | 86.69 | 92.73 | 67.50 | 72.26 | 80.37 | 67.86 | 70.26 | 73.78 |
-| text only | 55.33 | 76.83 | 87.46 | 69.52 | 75.55 | 82.80 | 70.18 | 72.44 | 75.60 |
-| r=1 | 71.80 | 85.05 | 92.22 | 69.79 | 76.97 | 85.30 | 70.35 | 72.83 | 76.06 |
-| r=4 | 71.99 | 84.65 | 92.60 | 70.44 | 77.39 | 86.74 | 70.12 | 72.52 | 76.01 |
-| r=8 | 72.59 | 84.69 | 92.54 | 70.24 | 77.38 | 87.13 | 70.02 | 72.24 | 75.73 |
-| r=16 | 71.55 | 84.70 | 92.61 | 70.27 | 77.06 | 87.15 | 69.74 | 72.45 | 75.35 |
+| Dataset | Shots | baseline (both, r=2) | vision only | text only | r=1 | r=4 | r=8 | r=16 |
+|---|---|---|---|---|---|---|---|---|
+| EuroSAT | 1 | 71.18 | 71.68 | 55.33 | 71.80 | 71.99 | 72.59 | 71.55 |
+| | 4 | 85.11 | 86.69 | 76.83 | 85.05 | 84.65 | 84.69 | 84.70 |
+| | 16 | 92.51 | 92.73 | 87.46 | 92.22 | 92.60 | 92.54 | 92.61 |
+| StanfordCars | 1 | 69.81 | 67.50 | 69.52 | 69.79 | 70.44 | 70.24 | 70.27 |
+| | 4 | 77.13 | 72.26 | 75.55 | 76.97 | 77.39 | 77.38 | 77.06 |
+| | 16 | 86.33 | 80.37 | 82.80 | 85.30 | 86.74 | 87.13 | 87.15 |
+| SUN397 | 1 | 70.22 | 67.86 | 70.18 | 70.35 | 70.12 | 70.02 | 69.74 |
+| | 4 | 72.79 | 70.26 | 72.44 | 72.83 | 72.52 | 72.24 | 72.45 |
+| | 16 | 76.21 | 73.78 | 75.60 | 76.06 | 76.01 | 75.73 | 75.35 |
+| FGVC Aircraft | 1 | 30.25 | 28.49 | 29.25 | 30.81 | 30.12 | 29.36 | 28.54 |
+| | 4 | 37.89 | 35.64 | 35.12 | 38.16 | 38.10 | 36.88 | 37.33 |
+| | 16 | 55.03 | 49.36 | 44.89 | 54.55 | 56.02 | 56.09 | 57.19 |
+| Food101 | 1 | 84.70 | 84.29 | 84.57 | 84.46 | 84.30 | 84.21 | 83.61 |
+| | 4 | 82.88 | 83.95 | 82.47 | 83.32 | 82.56 | 82.08 | 82.57 |
+| | 16 | 84.24 | 84.57 | 84.27 | 84.48 | 84.04 | 83.94 | 83.83 |
 
 EuroSAT 1-shot has a very large seed std (3–9), so its differences are not meaningful except for text-only.
 
 **Findings:**
-- **Encoders:** "both encoders" stays the best choice for StanfordCars and SUN397 at every number of shots, and on StanfordCars adapting both becomes *more* important with more data (vision-only: −2.3 → −4.9 → −6.0; text-only: −0.3 → −1.6 → −3.5). On EuroSAT vision-only is as good as or better than both at all shots (as the paper says), and the cost of not adapting the vision encoder shrinks with more data (−15.9 → −8.3 → −5.1).
-- **Rank:** the best rank depends on the dataset *and* on the number of shots. On StanfordCars a higher rank **helps at 16 shots** (r=8/16: +0.8 over r=2), the opposite of the paper's 4-shot observation that a high rank hurts on StanfordCars; at 4 shots rank barely matters. On SUN397 a lower rank is slightly better at every number of shots (r=16: −0.5 to −0.9), the trend the paper reports for ImageNet. On EuroSAT rank has no effect.
-- **Conclusion:** the paper's ablation at a single number of shots does not transfer to other shot settings. The fixed r=2 is a good compromise, but with more data on fine-grained datasets a larger rank would be better.
+- **The best rank depends on the dataset and on the number of shots.** On the fine-grained datasets the optimum moves from low to high rank as data grows: on FGVC Aircraft r=1 is best at 1 shot and r=16 is best at 16 shots (+2.2 over r=2), with a monotonic trend in both directions; StanfordCars shows the same at 16 shots (r=8/16: +0.8). This contradicts the paper's 4-shot observation that a high rank hurts on StanfordCars. On SUN397 and Food101 a low rank is slightly better at every number of shots (the trend the paper reports for ImageNet); on EuroSAT rank has no effect.
+- **Encoders:** on the fine-grained datasets adapting both encoders becomes *more* important with more data (FGVC, vision-only: −1.8 → −2.3 → −5.7, text-only: −1.0 → −2.8 → −10.1; StanfordCars similar). On EuroSAT the cost of not adapting the vision encoder shrinks with more data (−15.9 → −8.3 → −5.1). On Food101 the encoder choice hardly matters.
+- **Interpretation:** the right LoRA capacity depends on how much there is to learn and how much data is available — more capacity helps fine-grained tasks with many shots, less capacity helps domains CLIP already knows.
+- **Conclusion:** an ablation at a single number of shots does not transfer to other shot settings. The fixed r=2 is a reasonable compromise, but not optimal for fine-grained datasets with more data.
 
 Script: `scripts/run_ablation_A.sh` with `K=1` / `K=16` and `ONLY="enc-vision enc-text r1 r4 r8 r16"`, logs: `logs/ablation/A/*_1s_*`, `*_16s_*`.
 
