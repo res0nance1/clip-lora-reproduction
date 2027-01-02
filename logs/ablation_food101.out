@@ -1,0 +1,230 @@
+nohup: ignoring input
+2027-01-01 08:20:45 START food101 4-shot seed 1 enc-vision (--encoder vision)
+2027-01-01 08:27:06 END   **** Final test accuracy: 83.84. ****
+2027-01-01 08:27:06 START food101 4-shot seed 2 enc-vision (--encoder vision)
+2027-01-01 08:33:30 END   **** Final test accuracy: 83.69. ****
+2027-01-01 08:33:30 START food101 4-shot seed 3 enc-vision (--encoder vision)
+2027-01-01 08:39:45 END   **** Final test accuracy: 84.32. ****
+2027-01-01 08:39:45 START food101 4-shot seed 1 enc-text (--encoder text)
+2027-01-01 08:46:43 END   **** Final test accuracy: 81.88. ****
+2027-01-01 08:46:43 START food101 4-shot seed 2 enc-text (--encoder text)
+2027-01-01 08:53:45 END   **** Final test accuracy: 83.06. ****
+2027-01-01 08:53:45 START food101 4-shot seed 3 enc-text (--encoder text)
+2027-01-01 09:00:41 END   **** Final test accuracy: 82.48. ****
+2027-01-01 09:00:41 START food101 4-shot seed 1 r1 (--r 1)
+2027-01-01 09:09:36 END   **** Final test accuracy: 83.39. ****
+2027-01-01 09:09:36 START food101 4-shot seed 2 r1 (--r 1)
+2027-01-01 09:18:37 END   **** Final test accuracy: 83.49. ****
+2027-01-01 09:18:37 START food101 4-shot seed 3 r1 (--r 1)
+2027-01-01 09:27:30 END   **** Final test accuracy: 83.08. ****
+2027-01-01 09:27:30 START food101 4-shot seed 1 r4 (--r 4)
+2027-01-01 09:36:25 END   **** Final test accuracy: 82.34. ****
+2027-01-01 09:36:25 START food101 4-shot seed 2 r4 (--r 4)
+2027-01-01 09:45:18 END   **** Final test accuracy: 83.12. ****
+2027-01-01 09:45:18 START food101 4-shot seed 3 r4 (--r 4)
+2027-01-01 09:54:08 END   **** Final test accuracy: 82.21. ****
+2027-01-01 09:54:08 START food101 4-shot seed 1 r8 (--r 8)
+2027-01-01 10:02:57 END   **** Final test accuracy: 81.55. ****
+2027-01-01 10:02:57 START food101 4-shot seed 2 r8 (--r 8)
+2027-01-01 10:11:53 END   **** Final test accuracy: 82.26. ****
+2027-01-01 10:11:53 START food101 4-shot seed 3 r8 (--r 8)
+2027-01-01 10:20:50 END   **** Final test accuracy: 82.42. ****
+2027-01-01 10:20:50 START food101 4-shot seed 1 r16 (--r 16)
+2027-01-01 10:29:53 END   **** Final test accuracy: 81.91. ****
+2027-01-01 10:29:53 START food101 4-shot seed 2 r16 (--r 16)
+2027-01-01 10:38:56 END   **** Final test accuracy: 82.24. ****
+2027-01-01 10:38:56 START food101 4-shot seed 3 r16 (--r 16)
+2027-01-01 10:47:56 END   **** Final test accuracy: 81.65. ****
+2027-01-01 10:47:56 START food101 4-shot seed 1 m-q_r2 (--params q)
+2027-01-01 10:55:59 END   **** Final test accuracy: 84.42. ****
+2027-01-01 10:55:59 START food101 4-shot seed 2 m-q_r2 (--params q)
+2027-01-01 11:04:07 END   **** Final test accuracy: 84.33. ****
+2027-01-01 11:04:07 START food101 4-shot seed 3 m-q_r2 (--params q)
+2027-01-01 11:12:18 END   **** Final test accuracy: 84.28. ****
+2027-01-01 11:12:18 START food101 4-shot seed 1 m-k_r2 (--params k)
+2027-01-01 11:20:30 END   **** Final test accuracy: 85.13. ****
+2027-01-01 11:20:30 START food101 4-shot seed 2 m-k_r2 (--params k)
+2027-01-01 11:28:42 END   **** Final test accuracy: 85.15. ****
+2027-01-01 11:28:42 START food101 4-shot seed 3 m-k_r2 (--params k)
+2027-01-01 11:36:52 END   **** Final test accuracy: 85.18. ****
+2027-01-01 11:36:53 START food101 4-shot seed 1 m-v_r2 (--params v)
+2027-01-01 11:44:59 END   **** Final test accuracy: 82.69. ****
+2027-01-01 11:44:59 START food101 4-shot seed 2 m-v_r2 (--params v)
+2027-01-01 11:53:03 END   **** Final test accuracy: 83.77. ****
+2027-01-01 11:53:03 START food101 4-shot seed 3 m-v_r2 (--params v)
+2027-01-01 12:01:13 END   **** Final test accuracy: 83.20. ****
+2027-01-01 12:01:13 START food101 4-shot seed 1 m-o_r2 (--params o)
+2027-01-01 12:09:25 END   **** Final test accuracy: 82.72. ****
+2027-01-01 12:09:25 START food101 4-shot seed 2 m-o_r2 (--params o)
+2027-01-01 12:17:39 END   **** Final test accuracy: 83.43. ****
+2027-01-01 12:17:39 START food101 4-shot seed 3 m-o_r2 (--params o)
+2027-01-01 12:25:47 END   **** Final test accuracy: 83.16. ****
+2027-01-01 12:25:47 START food101 4-shot seed 1 m-qk_r2 (--params q k)
+2027-01-01 12:34:18 END   **** Final test accuracy: 83.72. ****
+2027-01-01 12:34:18 START food101 4-shot seed 2 m-qk_r2 (--params q k)
+2027-01-01 12:42:57 END   **** Final test accuracy: 84.06. ****
+2027-01-01 12:42:57 START food101 4-shot seed 3 m-qk_r2 (--params q k)
+2027-01-01 12:51:32 END   **** Final test accuracy: 83.57. ****
+2027-01-01 12:51:32 START food101 4-shot seed 1 m-qkvo_r2 (--params q k v o)
+2027-01-01 13:00:57 END   **** Final test accuracy: 81.59. ****
+2027-01-01 13:00:57 START food101 4-shot seed 2 m-qkvo_r2 (--params q k v o)
+2027-01-01 13:10:23 END   **** Final test accuracy: 82.51. ****
+2027-01-01 13:10:23 START food101 4-shot seed 3 m-qkvo_r2 (--params q k v o)
+nohup: ignoring input
+skip logs/ablation/A/food101_4s_s1_enc-vision.log
+skip logs/ablation/A/food101_4s_s2_enc-vision.log
+skip logs/ablation/A/food101_4s_s3_enc-vision.log
+skip logs/ablation/A/food101_4s_s1_enc-text.log
+skip logs/ablation/A/food101_4s_s2_enc-text.log
+skip logs/ablation/A/food101_4s_s3_enc-text.log
+skip logs/ablation/A/food101_4s_s1_r1.log
+skip logs/ablation/A/food101_4s_s2_r1.log
+skip logs/ablation/A/food101_4s_s3_r1.log
+skip logs/ablation/A/food101_4s_s1_r4.log
+skip logs/ablation/A/food101_4s_s2_r4.log
+skip logs/ablation/A/food101_4s_s3_r4.log
+skip logs/ablation/A/food101_4s_s1_r8.log
+skip logs/ablation/A/food101_4s_s2_r8.log
+skip logs/ablation/A/food101_4s_s3_r8.log
+skip logs/ablation/A/food101_4s_s1_r16.log
+skip logs/ablation/A/food101_4s_s2_r16.log
+skip logs/ablation/A/food101_4s_s3_r16.log
+skip logs/ablation/A/food101_4s_s1_m-q_r2.log
+skip logs/ablation/A/food101_4s_s2_m-q_r2.log
+skip logs/ablation/A/food101_4s_s3_m-q_r2.log
+skip logs/ablation/A/food101_4s_s1_m-k_r2.log
+skip logs/ablation/A/food101_4s_s2_m-k_r2.log
+skip logs/ablation/A/food101_4s_s3_m-k_r2.log
+skip logs/ablation/A/food101_4s_s1_m-v_r2.log
+skip logs/ablation/A/food101_4s_s2_m-v_r2.log
+skip logs/ablation/A/food101_4s_s3_m-v_r2.log
+skip logs/ablation/A/food101_4s_s1_m-o_r2.log
+skip logs/ablation/A/food101_4s_s2_m-o_r2.log
+skip logs/ablation/A/food101_4s_s3_m-o_r2.log
+skip logs/ablation/A/food101_4s_s1_m-qk_r2.log
+skip logs/ablation/A/food101_4s_s2_m-qk_r2.log
+skip logs/ablation/A/food101_4s_s3_m-qk_r2.log
+skip logs/ablation/A/food101_4s_s1_m-qkvo_r2.log
+skip logs/ablation/A/food101_4s_s2_m-qkvo_r2.log
+2027-01-01 14:34:19 START food101 4-shot seed 3 m-qkvo_r2 (--params q k v o)
+2027-01-01 14:43:44 END   **** Final test accuracy: 82.31. ****
+2027-01-01 14:43:44 START food101 4-shot seed 1 pos-half-up (--position half-up)
+2027-01-01 14:50:59 END   **** Final test accuracy: 83.59. ****
+2027-01-01 14:50:59 START food101 4-shot seed 2 pos-half-up (--position half-up)
+2027-01-01 14:58:16 END   **** Final test accuracy: 83.84. ****
+2027-01-01 14:58:16 START food101 4-shot seed 3 pos-half-up (--position half-up)
+2027-01-01 15:05:36 END   **** Final test accuracy: 83.47. ****
+2027-01-01 15:05:36 START food101 4-shot seed 1 pos-half-bottom (--position half-bottom)
+2027-01-01 15:14:11 END   **** Final test accuracy: 82.61. ****
+2027-01-01 15:14:11 START food101 4-shot seed 2 pos-half-bottom (--position half-bottom)
+2027-01-01 15:22:48 END   **** Final test accuracy: 83.33. ****
+2027-01-01 15:22:48 START food101 4-shot seed 3 pos-half-bottom (--position half-bottom)
+2027-01-01 15:31:24 END   **** Final test accuracy: 83.12. ****
+2027-01-01 15:31:24 START food101 4-shot seed 1 m-q_r16 (--params q --r 16)
+2027-01-01 15:39:35 END   **** Final test accuracy: 83.91. ****
+2027-01-01 15:39:35 START food101 4-shot seed 2 m-q_r16 (--params q --r 16)
+2027-01-01 15:47:47 END   **** Final test accuracy: 83.60. ****
+2027-01-01 15:47:47 START food101 4-shot seed 3 m-q_r16 (--params q --r 16)
+2027-01-01 15:55:53 END   **** Final test accuracy: 83.00. ****
+2027-01-01 15:55:53 START food101 4-shot seed 1 m-k_r16 (--params k --r 16)
+2027-01-01 16:04:19 END   **** Final test accuracy: 84.23. ****
+2027-01-01 16:04:19 START food101 4-shot seed 2 m-k_r16 (--params k --r 16)
+2027-01-01 16:12:29 END   **** Final test accuracy: 84.37. ****
+2027-01-01 16:12:29 START food101 4-shot seed 3 m-k_r16 (--params k --r 16)
+2027-01-01 16:20:43 END   **** Final test accuracy: 83.98. ****
+2027-01-01 16:20:43 START food101 4-shot seed 1 m-v_r16 (--params v --r 16)
+2027-01-01 16:28:44 END   **** Final test accuracy: 81.39. ****
+2027-01-01 16:28:44 START food101 4-shot seed 2 m-v_r16 (--params v --r 16)
+2027-01-01 16:36:57 END   **** Final test accuracy: 82.92. ****
+2027-01-01 16:36:57 START food101 4-shot seed 3 m-v_r16 (--params v --r 16)
+2027-01-01 16:45:03 END   **** Final test accuracy: 82.04. ****
+2027-01-01 16:45:03 START food101 4-shot seed 1 m-o_r16 (--params o --r 16)
+2027-01-01 16:53:16 END   **** Final test accuracy: 81.78. ****
+2027-01-01 16:53:16 START food101 4-shot seed 2 m-o_r16 (--params o --r 16)
+2027-01-01 17:01:30 END   **** Final test accuracy: 82.65. ****
+2027-01-01 17:01:30 START food101 4-shot seed 3 m-o_r16 (--params o --r 16)
+2027-01-01 17:09:37 END   **** Final test accuracy: 81.86. ****
+2027-01-01 17:09:37 START food101 4-shot seed 1 m-qk_r16 (--params q k --r 16)
+2027-01-01 17:18:06 END   **** Final test accuracy: 82.47. ****
+2027-01-01 17:18:06 START food101 4-shot seed 2 m-qk_r16 (--params q k --r 16)
+2027-01-01 17:26:32 END   **** Final test accuracy: 83.18. ****
+2027-01-01 17:26:32 START food101 4-shot seed 3 m-qk_r16 (--params q k --r 16)
+2027-01-01 17:35:01 END   **** Final test accuracy: 82.63. ****
+2027-01-01 17:35:01 START food101 4-shot seed 1 m-qkvo_r16 (--params q k v o --r 16)
+2027-01-01 17:44:27 END   **** Final test accuracy: 80.75. ****
+2027-01-01 17:44:27 START food101 4-shot seed 2 m-qkvo_r16 (--params q k v o --r 16)
+2027-01-01 17:53:46 END   **** Final test accuracy: 81.60. ****
+2027-01-01 17:53:46 START food101 4-shot seed 3 m-qkvo_r16 (--params q k v o --r 16)
+2027-01-01 18:03:31 END   **** Final test accuracy: 81.72. ****
+2027-01-01 18:03:31 START food101 1-shot seed 1 enc-vision (--encoder vision)
+2027-01-01 18:07:08 END   **** Final test accuracy: 84.75. ****
+2027-01-01 18:07:08 START food101 1-shot seed 2 enc-vision (--encoder vision)
+2027-01-01 18:10:49 END   **** Final test accuracy: 84.46. ****
+2027-01-01 18:10:49 START food101 1-shot seed 3 enc-vision (--encoder vision)
+2027-01-01 18:14:34 END   **** Final test accuracy: 83.66. ****
+2027-01-01 18:14:34 START food101 1-shot seed 1 enc-text (--encoder text)
+2027-01-01 18:18:17 END   **** Final test accuracy: 85.00. ****
+2027-01-01 18:18:17 START food101 1-shot seed 2 enc-text (--encoder text)
+2027-01-01 18:22:06 END   **** Final test accuracy: 85.02. ****
+2027-01-01 18:22:06 START food101 1-shot seed 3 enc-text (--encoder text)
+2027-01-01 18:26:02 END   **** Final test accuracy: 83.68. ****
+2027-01-01 18:26:02 START food101 1-shot seed 1 r1 (--r 1)
+2027-01-01 18:30:18 END   **** Final test accuracy: 85.11. ****
+2027-01-01 18:30:18 START food101 1-shot seed 2 r1 (--r 1)
+2027-01-01 18:34:34 END   **** Final test accuracy: 84.56. ****
+2027-01-01 18:34:34 START food101 1-shot seed 3 r1 (--r 1)
+2027-01-01 18:38:55 END   **** Final test accuracy: 83.70. ****
+2027-01-01 18:38:55 START food101 1-shot seed 1 r4 (--r 4)
+2027-01-01 18:43:17 END   **** Final test accuracy: 84.84. ****
+2027-01-01 18:43:17 START food101 1-shot seed 2 r4 (--r 4)
+2027-01-01 18:47:35 END   **** Final test accuracy: 84.28. ****
+2027-01-01 18:47:35 START food101 1-shot seed 3 r4 (--r 4)
+2027-01-01 18:51:54 END   **** Final test accuracy: 83.77. ****
+2027-01-01 18:51:54 START food101 1-shot seed 1 r8 (--r 8)
+2027-01-01 18:56:11 END   **** Final test accuracy: 84.21. ****
+2027-01-01 18:56:11 START food101 1-shot seed 2 r8 (--r 8)
+2027-01-01 19:00:38 END   **** Final test accuracy: 84.37. ****
+2027-01-01 19:00:38 START food101 1-shot seed 3 r8 (--r 8)
+2027-01-01 19:04:54 END   **** Final test accuracy: 84.05. ****
+2027-01-01 19:04:54 START food101 1-shot seed 1 r16 (--r 16)
+2027-01-01 19:09:07 END   **** Final test accuracy: 83.96. ****
+2027-01-01 19:09:07 START food101 1-shot seed 2 r16 (--r 16)
+2027-01-01 19:13:16 END   **** Final test accuracy: 84.00. ****
+2027-01-01 19:13:16 START food101 1-shot seed 3 r16 (--r 16)
+2027-01-01 19:17:27 END   **** Final test accuracy: 82.88. ****
+2027-01-01 19:17:27 START food101 16-shot seed 1 enc-vision (--encoder vision)
+2027-01-01 19:33:22 END   **** Final test accuracy: 84.67. ****
+2027-01-01 19:33:22 START food101 16-shot seed 2 enc-vision (--encoder vision)
+2027-01-01 19:49:05 END   **** Final test accuracy: 84.42. ****
+2027-01-01 19:49:05 START food101 16-shot seed 3 enc-vision (--encoder vision)
+2027-01-01 20:04:55 END   **** Final test accuracy: 84.63. ****
+2027-01-01 20:04:55 START food101 16-shot seed 1 enc-text (--encoder text)
+2027-01-01 20:22:55 END   **** Final test accuracy: 84.70. ****
+2027-01-01 20:22:55 START food101 16-shot seed 2 enc-text (--encoder text)
+2027-01-01 20:40:59 END   **** Final test accuracy: 84.01. ****
+2027-01-01 20:40:59 START food101 16-shot seed 3 enc-text (--encoder text)
+2027-01-01 20:59:19 END   **** Final test accuracy: 84.11. ****
+2027-01-01 20:59:19 START food101 16-shot seed 1 r1 (--r 1)
+2027-01-01 21:25:01 END   **** Final test accuracy: 84.84. ****
+2027-01-01 21:25:01 START food101 16-shot seed 2 r1 (--r 1)
+2027-01-01 21:50:40 END   **** Final test accuracy: 84.04. ****
+2027-01-01 21:50:40 START food101 16-shot seed 3 r1 (--r 1)
+2027-01-01 22:16:20 END   **** Final test accuracy: 84.56. ****
+2027-01-01 22:16:20 START food101 16-shot seed 1 r4 (--r 4)
+2027-01-01 22:41:47 END   **** Final test accuracy: 84.51. ****
+2027-01-01 22:41:47 START food101 16-shot seed 2 r4 (--r 4)
+2027-01-01 23:07:21 END   **** Final test accuracy: 83.95. ****
+2027-01-01 23:07:21 START food101 16-shot seed 3 r4 (--r 4)
+2027-01-01 23:33:00 END   **** Final test accuracy: 83.65. ****
+2027-01-01 23:33:00 START food101 16-shot seed 1 r8 (--r 8)
+2027-01-01 23:58:40 END   **** Final test accuracy: 84.29. ****
+2027-01-01 23:58:40 START food101 16-shot seed 2 r8 (--r 8)
+2027-01-02 00:24:08 END   **** Final test accuracy: 83.96. ****
+2027-01-02 00:24:08 START food101 16-shot seed 3 r8 (--r 8)
+2027-01-02 00:49:51 END   **** Final test accuracy: 83.58. ****
+2027-01-02 00:49:51 START food101 16-shot seed 1 r16 (--r 16)
+2027-01-02 01:15:36 END   **** Final test accuracy: 84.24. ****
+2027-01-02 01:15:36 START food101 16-shot seed 2 r16 (--r 16)
+2027-01-02 01:41:23 END   **** Final test accuracy: 83.82. ****
+2027-01-02 01:41:23 START food101 16-shot seed 3 r16 (--r 16)
+2027-01-02 02:07:15 END   **** Final test accuracy: 83.44. ****
